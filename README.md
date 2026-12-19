@@ -61,8 +61,6 @@ Kurulum gerekmez:
 
 Hata bildirimi, öneri ve sorular için issue açabilir ya da **[iletisim@raporla.org](mailto:iletisim@raporla.org)** adresine yazabilirsiniz. Bildirime çıktının kapağındaki sürüm bilgisini ve mümkünse kişisel bilgilerden arındırılmış bir örnek dosyayı eklemek incelemeyi hızlandırır.
 
-**Sıradakiler:** TMS 29 enflasyon düzeltmesi · birleşik sözleşme değişiklikleri · yapay zekâ asistanları için MCP sunucusu ve beceri (skill)
-
 ## Lisans
 
 [Apache License 2.0](LICENSE). Excel okuma için kullanılan [SheetJS Community Edition](https://sheetjs.com/) da Apache License 2.0 ile lisanslanmıştır.
