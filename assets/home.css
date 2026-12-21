@@ -189,10 +189,7 @@ main > section.contact{border-top:0;padding-top:0}
   .features .container{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:520px){
-  .howto-fly{display:none}
-  .howto-tpl{grid-template-columns:auto minmax(0,1fr)}
-  .howto-tpl .btn{grid-column:1/-1;justify-content:center}
-  .howto-steps .node{padding:22px 6px 14px}
+  .howto{display:none} /* dar ekranda adım kutularındaki metin sığmıyor; tanıtım kutusu gizlenir */
 }
 @media (max-width:680px){
   .list li{padding:8px 16px;gap:12px}
