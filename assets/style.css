@@ -1,0 +1,128 @@
+/* Inter (değişken yazı tipi, SIL Open Font License 1.1, fonts/OFL.txt): site içinden yüklenir, dış sunucuya istek gitmez.
+   Kaynak: @fontsource-variable/inter 5.3.1. latin-ext Türkçe karakterleri (ğ, ş, İ) kapsar. */
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-ext-wght-normal.woff2) format("woff2-variations"),url(fonts/inter-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-wght-normal.woff2) format("woff2-variations"),url(fonts/inter-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{
+  --bg:#0a0a0c;
+  --line:#232329;
+  --text:#f4f4f5;
+  --soft:#dbdbe2;
+  --muted:#a1a1ad;
+  --accent:#c6ff00;
+  --accent-2:#d8ff4a;
+  --glow:rgba(198,255,0,.28);
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --nav-h:64px;
+  --pad:96px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav-h)}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.6;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--accent);color:#0a0a0c}
+::-moz-selection{background:var(--accent);color:#0a0a0c}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1200px,100% - 48px);margin-inline:auto}
+.section-title{font-size:clamp(1.7rem,3.2vw,2.5rem);font-weight:700;letter-spacing:-.035em;line-height:1.15}
+.kicker{color:var(--accent);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:12px;display:block}
+.intro{color:var(--soft);font-size:1.05rem;margin-top:14px}
+
+/* ---------- NAV ---------- */
+.nav{
+  position:fixed;inset:0 0 auto 0;z-index:100;height:var(--nav-h);
+  border-bottom:1px solid transparent;
+  transition:background .35s,border-color .35s,backdrop-filter .35s;
+  animation:navIn .9s var(--ease) both;
+}
+.nav.scrolled{background:rgba(10,10,12,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+@keyframes navIn{from{opacity:0;transform:translateY(-16px)}}
+.nav .container{height:100%;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:700;font-size:1.05rem;letter-spacing:-.02em}
+.logo span b{color:var(--accent);font-weight:700}
+.nav-links{display:flex;align-items:center;gap:30px;list-style:none}
+.nav-links a{position:relative;display:block;padding:6px 0;color:var(--soft);font-size:.95rem;font-weight:500;transition:color .2s}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;background:var(--accent);box-shadow:0 0 10px var(--glow);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav-links a:hover,.nav-links a.active{color:#fff}
+.nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1)}
+/* GitHub: menünün sonunda küçük çerçeveli buton */
+.nav-links a.nav-gh{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid #3a3a43;border-radius:10px;color:var(--text);font-size:.88rem;font-weight:700;transition:border-color .2s,color .2s}
+.nav-links a.nav-gh svg{width:16px;height:16px}
+.nav-links a.nav-gh::after{display:none}
+.nav-links a.nav-gh:hover{border-color:var(--accent);color:var(--accent)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--text);width:40px;height:40px;border-radius:10px;cursor:pointer}
+.burger svg{width:20px;height:20px}
+
+/* ---------- BUTON ---------- */
+.btn{
+  position:relative;display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:12px;
+  background:var(--accent);color:#0a0a0c;font-weight:700;font-size:1rem;
+  box-shadow:0 10px 28px -10px var(--glow);transition:background .25s;
+}
+.btn svg{width:18px;height:18px;transition:transform .25s}
+.btn:hover{background:var(--accent-2)}
+.btn:hover .arrow{transform:translateX(4px)}
+.btn.sm{gap:8px;padding:9px 16px;border-radius:10px;font-size:.88rem;white-space:nowrap}
+.btn.sm svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- SAYFA ÜSTÜ IŞIMA ---------- */
+.glow{position:relative;isolation:isolate;overflow:clip}
+.glow::after{
+  content:"";position:absolute;z-index:-1;width:1300px;height:760px;max-width:140vw;left:50%;top:-380px;transform:translateX(-50%);
+  background:radial-gradient(ellipse at center,rgba(198,255,0,.30) 0%,rgba(198,255,0,.14) 38%,transparent 70%);
+}
+
+/* ---------- PANEL: şablon kutusu ve adım panelinin ortak zemini ---------- */
+/* Yarı saydam: zemin (petek, ışıma) hafifçe görünür. Anasayfadaki şablon ve adım kutularıyla aynı ton */
+.panel{border:1px solid var(--line);background:rgba(255,255,255,.025);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+
+/* ---------- ÜÇ ADIMLI PANEL (anasayfa "Nasıl Kullanılır" ve araç akışı) ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;padding:10px;border-radius:24px;list-style:none}
+.steps > li{position:relative;display:flex}
+.steps > li + li::before{content:"";position:absolute;right:calc(100% + 15px);top:50%;width:7px;height:7px;border:solid #4a4a54;border-width:2px 2px 0 0;transform:translateY(-50%) rotate(45deg);transition:border-color .3s}
+.node{display:flex;flex-direction:column;align-items:center;width:100%;border:1.5px dashed #45454f;border-radius:16px;background:rgba(255,255,255,.025);text-align:center}
+.ico{display:grid;place-items:center;width:52px;height:52px;margin-bottom:14px;border-radius:50%;color:var(--accent);background:rgba(198,255,0,.1)}
+.ico svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.node :is(h3,strong){font-size:1.02rem;font-weight:700;line-height:1.35;letter-spacing:-.01em}
+.node :is(p,small){margin-top:4px;color:var(--muted);font-size:.83rem;line-height:1.45}
+
+/* ---------- FOOTER ---------- */
+body{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
+main{flex:1}
+footer{border-top:1px solid var(--line);padding:24px 0 28px;color:var(--muted);font-size:.86rem}
+footer .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+footer a:hover{color:var(--accent)}
+.foot-logo{color:var(--text)}
+.foot-logo span{color:var(--accent)}
+.foot-links{display:flex;flex-wrap:wrap;gap:20px}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:900px){
+  .nav-links{gap:20px}
+}
+@media (max-width:760px){
+  .steps{grid-template-columns:minmax(0,1fr);gap:28px}
+  .steps > li + li::before{right:auto;left:50%;top:-14px;transform:translate(-50%,-50%) rotate(135deg)}
+}
+@media (max-width:680px){
+  :root{--pad:64px}
+  .burger{display:grid;place-items:center}
+  .nav.menu-open{background:rgba(10,10,12,.96);border-color:var(--line)}
+  .nav-links{
+    position:absolute;top:var(--nav-h);left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;
+    padding:10px 24px 20px;background:#0a0a0c;border-bottom:1px solid var(--line);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 0}
+  .nav-links a::after{bottom:6px;right:auto;width:28px}
+  .nav-links a.nav-gh{margin-top:8px;padding:10px 16px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-delay:0s!important;transition-duration:.001ms!important}
+}

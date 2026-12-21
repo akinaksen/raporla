@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TFRS 16 Hesaplama Aracı - Raporla.org</title>
+<meta name="description" content="Kiralamalar için kira yükümlülüğü ve kullanım hakkı varlığı hesaplaması.">
+<link rel="canonical" href="https://raporla.org/araclar/tfrs-16/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Raporla.org">
+<meta property="og:url" content="https://raporla.org/araclar/tfrs-16/">
+<meta property="og:title" content="TFRS 16 Hesaplama - Raporla.org">
+<meta property="og:description" content="Kiralamalar için kira yükümlülüğü ve kullanım hakkı varlığı hesaplaması.">
+<meta property="og:image" content="https://raporla.org/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/style.css?v=0.1.1">
+<link rel="stylesheet" href="../../assets/dokuman.css?v=0.1.1">
+<link rel="stylesheet" href="../../assets/arac.css?v=0.1.1">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="container">
+    <a href="../../" class="logo" aria-label="Raporla.org">
+      <span>Raporla<b>.org</b></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../../">Anasayfa</a></li>
+      <li><a href="../../#hedefimiz">Hedefimiz</a></li>
+      <li><a href="../../#araclar">Araçlar</a></li>
+      <li><a href="../../#iletisim">İletişim</a></li>
+      <li><a class="nav-gh" href="https://github.com/akinaksen/raporla" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>
+        GitHub
+      </a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="glow">
+<div class="container sub-page">
+  <span class="kicker"><a href="../../#araclar">Araçlar</a></span>
+  <h1 class="section-title">TFRS 16 Hesaplama Aracı</h1>
+  <p class="intro">Kiralamalar için kira yükümlülüğü ve kullanım hakkı varlığı hesaplaması.</p>
+
+    <!-- ŞABLON -->
+    <div class="panel template">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a1 1 0 00-1 1v16a1 1 0 001 1h12a1 1 0 001-1V8zM14 3v5h5M9 13h6M9 17h6"/></svg>
+      <div><strong>Excel şablonu</strong><span>Başlamadan önce şablon dosyasını indirin ve doldurun. Sonrasında aşağıdaki adımları takip edin.</span>
+        <span class="ornek">
+          <a href="TFRS16_Ornek_Sablon.xlsx" download="TFRS16_Ornek_Sablon.xlsx"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a1 1 0 00-1 1v16a1 1 0 001 1h12a1 1 0 001-1V8zM14 3v5h5M9 14l2 2 4-4"/></svg>Dolu örnek şablon</a>
+          <a href="TFRS16_Ornek_Sonuc.xlsx" download="TFRS16_Ornek_Sonuc.xlsx"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a1 1 0 00-1 1v16a1 1 0 001 1h12a1 1 0 001-1V8zM14 3v5h5M9 17v-3M12 17v-5M15 17v-2"/></svg>Örnek sonuç çıktısı</a>
+        </span></div>
+      <a class="btn sm" href="TFRS16_Sablon.xlsx" download="TFRS16_Sablon">Şablonu indir<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></a>
+    </div>
+
+    <ol class="panel steps flowbar">
+      <li class="stage" id="s1" data-state="empty">
+        <button class="node" id="upload" type="button">
+          <span class="ico"><svg class="i-empty" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 15v4a1 1 0 001 1h14a1 1 0 001-1v-4"/></svg><svg class="i-filled" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a1 1 0 00-1 1v16a1 1 0 001 1h12a1 1 0 001-1V8zM14 3v5h5M9 13l6 5M15 13l-6 5"/></svg></span>
+          <strong id="uploadTitle">Buraya sürükleyin</strong>
+          <small id="uploadHint">veya seçmek için tıklayın</small>
+        </button>
+        <input type="file" id="file" accept=".xlsx" hidden>
+      </li>
+      <li class="stage" id="s2" data-state="locked">
+        <button class="node" id="calc" type="button" aria-describedby="legal" disabled>
+          <span class="ico"><svg class="i-locked" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 011 1v16a1 1 0 01-1 1H6a1 1 0 01-1-1V4a1 1 0 011-1zM8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16.5h.01M12 16.5h.01M15.5 16.5h.01"/></svg><svg class="i-ready" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><i class="i-busy"></i><svg class="i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <strong id="calcTitle">Hesapla</strong>
+          <small id="calcHint">Önce dosya yükleyin</small>
+        </button>
+        <p class="legal" id="legal">Hesapla'ya tıklayarak <a href="../../yasal/" target="_blank" rel="noopener">Kullanım Şartları ve Yasal Uyarı</a> metnini okuduğunuzu ve kabul ettiğinizi onaylarsınız.</p>
+      </li>
+      <li class="stage" id="s3" data-state="locked">
+        <button class="node" id="download" type="button" disabled>
+          <span class="ico"><svg class="i-locked" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg><svg class="i-ready" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></span>
+          <strong>Sonucu indirin</strong>
+          <small id="downloadHint">Hesaplama sonrası açılır</small>
+        </button>
+      </li>
+    </ol>
+
+    <p id="status" role="status"></p>
+    <div id="kontrolKutusu" class="kontrol-kutusu" hidden></div>
+
+
+  <div class="docs">
+    <nav class="toc" aria-label="İçindekiler">
+      <span class="kicker">İçindekiler</span>
+      <ol>
+        <li><a href="#neden">Neden Ayrı Bir Araç?</a></li>
+        <li><a href="#garanti">Sonuçlar İçin Garanti</a></li>
+        <li><a href="#amac">TFRS 16 Kiralamalar</a></li>
+        <li><a href="#temelkavramlar">Temel Kavramlar</a></li>
+        <li><a href="#arac">Aracın Çalışma Biçimi</a></li>
+        <li><a href="#kullanim">Şablonun Doldurulması</a></li>
+        <li><a href="#yontem">Hesaplama Yöntemi</a></li>
+        <li><a href="#kontroller">Kontroller</a></li>
+        <li><a href="#cikti">Çıktı Dosyası</a></li>
+        <li><a href="#kapsam">Kapsam ve Sınırlamalar</a></li>
+        <li><a href="#dogrulama">Doğrulama</a></li>
+        <li><a href="#kaynaklar">Kaynaklar</a></li>
+      </ol>
+    </nav>
+
+    <article class="post">
+      <span class="kicker">Dokümantasyon</span>
+      <h2 class="section-title">TFRS 16 Hesaplama Aracı</h2>
+      <p class="lead">Standardın temel hükümleri, aracın hesaplama yöntemi, şablonun doldurulması, çıktının okunması ve kapsam sınırları.</p>
+
+<section id="neden">
+  <h3>Neden Ayrı Bir Araç?</h3>
+
+  <p>Bir kira sözleşmesini yapay zekâ sohbetine verip TFRS 16 hesabı istemek kolaydır; tek ve sade bir sözleşmede makul bir sonuç da çıkabilir. Gerçek bir kiralama portföyü ise başka bir iştir: günlük bileşik faizle ilerleyen çok sayıda satır, değişikliklerle bölünen ödeme planları, her ay ayrı kurla çevrilen dövizli bakiyeler, birbirine bağlı süre, opsiyon ve fesih kararları.</p>
+  <h5>Hesabı doğrudan yapay zekâya bırakmanın riskleri</h5>
+  <ul>
+    <li><strong>Aritmetik hata:</strong> dil modelleri hesap makinesi değildir; uzun hesap zincirlerinde ara adımlarda hata yapabilir ve bu hata sonraki her tutara taşınır.</li>
+    <li><strong>Tekrarlanamayan sonuç:</strong> aynı girdi farklı zamanlarda farklı sonuç verebilir. Geçen dönemin rakamı yeniden üretilemediği için geriye dönük denetim yapılamayabilir.</li>
+    <li><strong>Sessiz varsayım:</strong> eksik veya çelişkili bilgi sorulmadan tamamlanabilir. Kullanıcı hangi kararın kendisine, hangisinin modele ait olduğunu ayırt edemeyebilir.</li>
+    <li><strong>Karışan sözleşmeler:</strong> uzun bir portföyde bir sözleşmenin oranı, süresi veya kuru başka bir sözleşmeye taşınabilir; bir sözleşme hesaptan düşebilir.</li>
+    <li><strong>İzlenemeyen hesap:</strong> sonuç bir metin veya tablo olarak gelir; hangi ödemenin hangi oranla iskonto edildiği, hangi kurun kullanıldığı hücre hücre gösterilemez ve denetçiye kanıt olarak sunulamaz.</li>
+    <li><strong>Maliyet:</strong> her dönem, her yeni sözleşme ve her değişiklikte hesap baştan istenir ve sonucu yeniden kontrol etmek gerekir. Kullanım ücreti ve kontrol emeği her seferinde yeniden harcanır.</li>
+  </ul>
+  <h5>Bu aracın yaklaşımı</h5>
+  <ul>
+    <li><strong>Sabit kurallar:</strong> her hesap kuralı standarttaki paragrafına bağlı olarak kodla uygulanır; aynı girdi her zaman aynı sonucu verir.</li>
+    <li><strong>Tahmin yok:</strong> eksik veya tutarsız girdide hesap yapılmaz; sorun hücre adresiyle bildirilir. Yargı gerektiren kararlar kullanıcıdan alınır ve çıktıda görünür.</li>
+    <li><strong>Kendi başına yeterli çıktı:</strong> sonuç, formüllerle birbirine bağlı bir Excel dosyasıdır. Araca bir gün erişim kalmasa bile dosya kendi içinde yeniden hesaplanır, hücre hücre izlenir ve denetlenir.</li>
+    <li><strong>Kendi kendini kontrol eden rapor:</strong> hareket tabloları, muhasebe kayıtları ve özet tutarlar birbirleriyle karşılaştırılır; tutmayan bir kontrol kapak sayfasında görünür.</li>
+    <li><strong>Veri gizliliği ve düşük maliyet:</strong> hesap tarayıcıda yapılır; dosya hiçbir sunucuya gönderilmez. Kurulum, hesap açma veya abonelik gerekmez; her dönem aynı şablonla saniyeler içinde yeniden çalıştırılır.</li>
+    <li><strong>Açık kaynak:</strong> kodun ve kuralların tamamı görülebilir. Bir hesabın nasıl yapıldığı merak edildiğinde kaynağına bakılabilir, hata bildirilebilir, düzeltme önerilebilir. Kendi TFRS 16 modelini sıfırdan kurgulamak isteyen herkes buradan başlayıp kendi ihtiyacına göre geliştirebilir.</li>
+  </ul>
+  <h5>Nasıl geliştirildi?</h5>
+  <p>Araç, TFRS 16 hesaplamasındaki eksikleri ve ihtiyaçları bilen bir denetçinin girdi ve çıktı tasarımıyla başladı; girdiden sonuca götüren kural ve hesaplama motoru, yapay zekâ desteğiyle haftalar süren bir çalışmada geliştirildi.</p>
+  <p> Süreç, yukarıdaki risklerin ne kadar gerçek olduğunu da gösterdi. Yapay zekânın yazdığı ve "test edildi" dediği kodlarda; önlemesi gereken hataya izin veren kontroller, test dosyalarında kayan veri doğrulamaları, standarda aykırı varsayımlar, satın alınan varlığın kullanım hakkı varlığında kalmaya devam etmesi, biten sözleşmelerde birikmiş amortismanın kapanmaması, dövizli restorasyon faizinin yanlış kurla çevrilmesi gibi hatalar çıktı. Bunların çoğunu girdileri ve çıktıları satır satır inceleyen geliştirici, sürümleri test eden arkadaşları/meslektaşları, bir kısmını da ayrı yürütülen bağımsız test turları ve başka yapay zekâ modelleri buldu. Her bulgudan sonra motorun yapısı, formüller ve şablon yeniden düzenlendi; şablon ve motor defalarca sürüm değiştirdi. </p>
+  <p>Formülsüz çıktılar denetlenebilirliği azaltıyor, formüllü çıktılarda ise iç içe geçmiş uzun formüller kolayca anlaşılmıyordu. Bütün kararları kullanıcıya bırakmak kullanım kolaylığından vazgeçmek, her şeye hesaplayıcının karar vermesi ise yanlış varsayımlar anlamına geliyordu. Denge; sahadaki ihtiyaçlar, teknik imkânlar ve aracın amacı birlikte gözetilerek kuruldu.</p>
+  <p>Tespit edilen her hatanın tekrar etmemesi için bir hesap kuralı ya da bir kontrol eklendi. Standardın kiracı hükümleri ve Türkiye'deki uygulama taranarak kapsam dışında kalan konular ayrıca listelendi. Sonuçlar her seferinde aracın kodunu kullanmayan ayrı bir hesapla ve çıktı dosyasının bir hesap tablosu programında yeniden hesaplanmasıyla karşılaştırıldı (<a href="#dogrulama">Doğrulama</a>). Ortaya çıkan araç, yapay zekânın hızını muhasebe ve denetim yargısıyla ve sabit kuralların tekrarlanabilirliğiyle birleştirmeyi hedefliyor.</p>
+  <p>Bir sonraki hedef, yapay zekâ araçlarının da hesabı kendileri yapmak yerine bu aracı kullanarak tutarlı sonuç üretebilmesi: aracın, yapay zekâ asistanlarının çağırabileceği bir bağlantı (MCP sunucusu) ve beceri (skill) olarak sunulması.</p>
+</section>
+
+<section id="garanti">
+  <h3>Sonuçlar İçin Garanti</h3>
+
+  <div class="note risk">
+    <strong>Hesaplamalar için hiçbir garanti verilmez</strong>
+    <p>Araç açık kaynaklıdır ve olduğu gibi sunulur. Ürettiği tutarların doğruluğu, eksiksizliği veya belirli bir amaca uygunluğu konusunda açık ya da örtülü hiçbir garanti verilmez. Çıktı, finansal tablolara alınmadan önce TFRS 16 konusunda yetkin bir kişi tarafından gözden geçirilmelidir. Sonuçların kullanılmasından doğan sorumluluk kullanıcıya aittir. Ayrıntı: <a href="../../yasal/">Kullanım Şartları ve Yasal Uyarı</a>.</p>
+  </div>
+  <p>Bu bir çekince cümlesinden ibaret değildir; TFRS 16 hesaplamasının yapısından kaynaklanır. Aracın tek başına doğru sonuç <em>garanti edememesinin</em> nedenleri şunlardır:</p>
+  <ol>
+    <li><strong>Sonuç, girdideki yargılara bağlıdır.</strong> Kiralama süresi, uzatma ve fesih opsiyonlarının makul ölçüde kesin olup olmadığı, iskonto oranı, bir değişikliğin ayrı kiralama sayılıp sayılmadığı gibi kararlar standardın kullanıcıya bıraktığı yargılardır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.18</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.26</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.44</a>. Araç bu kararları girdi olarak alır ve tutarlı biçimde uygular; kararın doğruluğunu sınayamaz. Yanlış bir yargı, hatasız işleyen bir hesaplamayla yanlış bir tutara dönüşür.</li>
+    <li><strong>Standart bazı noktalarda yöntem seçimi bırakır.</strong> Gün sayımı, süre kısaltmada yükümlülük azalışının hesabı, aynı gündeki olayların sırası gibi konularda araç belirli seçimler yapar (<a href="#y-secimler">Yöntem seçimleri</a>). Başka makul seçimler, farklı ama yine savunulabilir tutarlar üretir.</li>
+    <li><strong>Kapsam sınırlıdır.</strong> Standardın bazı hükümleri araçta yoktur veya kısmen karşılanır; bunlar araç dışında tamamlanmalıdır (<a href="#kapsam">Kapsam ve Sınırlamalar</a>).</li>
+    <li><strong>Veri kullanıcıdan gelir.</strong> Ödeme planı, kurlar ve tutarlar doğrulanmadan hesaplanır. Kontroller tutarsızlığı yakalar, ancak tutarlı ama yanlış girilmiş bir tutarı yakalayamaz.</li>
+    <li><strong>Doğrulama bağımsız değildir ve araç erken aşamadadır.</strong> Test örnekleri aracın geliştirme sürecinde hazırlanmıştır (<a href="#dogrulama">Doğrulama</a>).</li>
+  </ol>
+  <p>Araç bu riskleri azaltmak için tasarlanmıştır: hatalı veya tutarsız girdide hesaplama yapmaz, her tutarı formül olarak yazar ve her adımı izlenebilir kılar. Böylece sonuç, gözden geçiren kişi tarafından hücre hücre doğrulanabilir. Doğrulamanın kendisi ise kullanıcının sorumluluğundadır.</p>
+</section>
+
+<section id="amac">
+  <h3>TFRS 16 Kiralamalar</h3>
+
+  <p>TFRS 16, kiralamaların finansal tablolara alınması, ölçümü, sunumu ve açıklanmasına ilişkin ilkeleri belirler <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.1</a>. Türkiye'de Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumu (KGK) tarafından yayımlanmıştır (16.04.2018 tarihli ve 29826 sayılı Resmî Gazete) ve 1 Ocak 2019 ve sonrasında başlayan hesap dönemlerinde uygulanır. Paragraf numaraları UFRS 16 (IFRS 16) ile aynıdır. Bu sayfadaki <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.26</a> gibi atıflar standardın <a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener">KGK metnine</a> bağlantıdır.</p>
+<section id="amac-model">
+  <h4>Eski model ve yeni model</h4>
+
+  <p>TMS 17'de kiracı, kiralamayı finansal veya faaliyet kiralaması olarak sınıflandırırdı. Faaliyet kiralamaları bilanço dışında kalır, kira ödemesi gider yazılırdı. TFRS 16 kiracı için bu ayrımı kaldırır: kısa vadeli ve düşük değerli kiralamalar dışında her kiralama bilançoya alınır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.22</a>. Kiraya veren ise finansal ve faaliyet kiralaması ayrımını büyük ölçüde korur. Araç yalnızca kiracı tarafını hesaplar.</p>
+  <div class="table-wrap"><table>
+  <thead><tr><th>Kalem</th><th>Ne anlatır?</th><th>Nasıl ölçülür?</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Kira yükümlülüğü</strong></td><td>Gelecekte ödenecek kiraların bugünkü değeri: bir borç</td><td>Ödenmemiş kira ödemelerinin iskonto oranıyla bugünkü değeri <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.26</a></td></tr>
+    <tr><td><strong>Kullanım hakkı varlığı (KHV)</strong></td><td>Varlığı kiralama süresince kullanma hakkı: bir varlık</td><td>Yükümlülük + başlangıçta ödenenler + doğrudan maliyetler + restorasyon − teşvikler <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.24</a></td></tr>
+  </tbody>
+</table></div>
+  <p>Sonraki dönemlerde yükümlülük faizle artar, ödemelerle azalır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.36</a>; KHV amortismanla azalır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.31</a>. Gelir tablosunda kira gideri yerine <strong>faiz gideri</strong> ve <strong>amortisman gideri</strong> görünür <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.49</a>.</p>
+  <div class="note muted">
+    <strong>BOBİ FRS uygulayan işletmeler için değildir</strong>
+    <p>BOBİ FRS Bölüm 15, kiracı açısından finansal kiralama ile faaliyet (geleneksel) kiralama ayrımını korur. Aracın bütün kiralamaları bilançoya alan modeli BOBİ FRS'deki faaliyet kiralamalarına uygulanmamalıdır.</p>
+  </div>
+</section>
+<section id="amac-ornek">
+  <h4>Sayısal bir örnek</h4>
+
+  <div class="example">
+    <header>Sayısal örnek <span>3 yıl · yıl sonunda 100 TL · %10</span></header>
+    <div>
+      <p>Üç yıllık bir kiralamada her yıl sonunda 100 TL kira ödeniyor, yıllık iskonto oranı %10, başka ödeme yok.</p>
+      <div class="formula"><span class="eq">Yükümlülük = 100/1,10 + 100/1,10² + 100/1,10³ = <b>248,69</b></span><span class="eq">KHV = 248,69 → yıllık amortisman = 248,69 / 3 = <b>82,90</b></span></div>
+      <div class="table-wrap"><table class="compact">
+  <thead><tr><th>Yıl</th><th class="num">Açılış</th><th class="num">Faiz (%10)</th><th class="num">Ödeme</th><th class="num">Kapanış</th><th class="num">Amortisman</th><th class="num">Toplam gider</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td class="num">248,69</td><td class="num">24,87</td><td class="num">100,00</td><td class="num">173,55</td><td class="num">82,90</td><td class="num">107,76</td></tr>
+    <tr><td>2</td><td class="num">173,55</td><td class="num">17,36</td><td class="num">100,00</td><td class="num">90,91</td><td class="num">82,90</td><td class="num">100,25</td></tr>
+    <tr><td>3</td><td class="num">90,91</td><td class="num">9,09</td><td class="num">100,00</td><td class="num">0,00</td><td class="num">82,90</td><td class="num">91,99</td></tr>
+  </tbody>
+</table></div>
+      <p>Üç yılın toplam gideri yine 300 TL'dir; ancak gider ilk yıllarda yüksek, son yıllarda düşüktür, çünkü faiz azalan bakiyeden hesaplanır. Araç aynı mantığı gün bazında, gerçek ödeme planıyla ve değişiklikler, döviz, restorasyon gibi unsurlarla birlikte uygular.</p>
+    </div>
+  </div>
+</section>
+<section id="amac-degisiklik">
+  <h4>Zor kısım: değişiklikler</h4>
+
+  <p>Kiralamalar sabit kalmaz: kira artar, süre uzar veya kısalır, alan küçülür, sözleşme feshedilir. Standart her durum için ayrı kural koyar <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.39–16.46</a>. Bazılarında fark KHV'ye eklenir, bazılarında kâr veya zarara yazılır; bazılarında iskonto oranı güncellenir, bazılarında değişmez. Hesaplamanın en çok hata yapılan kısmı burasıdır ve araçta her değişiklik ayrı bir ölçüm satırı olarak izlenir (<a href="#y-degisiklik">Sözleşme değişiklikleri</a>).</p>
+</section>
+<section id="amac-iliskili">
+  <h4>İlişkili standartlar</h4>
+<div class="table-wrap"><table>
+  <thead><tr><th>Standart</th><th>Araçtaki ilgisi</th></tr></thead>
+  <tbody>
+    <tr><td><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2021.pdf" target="_blank" rel="noopener">TMS 21 Kur Değişiminin Etkileri</a></td><td>Dövizli sözleşmeler: yükümlülük kapanış kuruyla, KHV işlem tarihindeki kurla</td></tr>
+    <tr><td><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2037.pdf" target="_blank" rel="noopener">TMS 37 Karşılıklar, Koşullu Borçlar ve Koşullu Varlıklar</a></td><td>Restorasyon ve söküm karşılığı ile iskontonun çözülmesi</td></tr>
+    <tr><td><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2016.pdf" target="_blank" rel="noopener">TMS 16 Maddi Duran Varlıklar</a></td><td>Amortisman (<a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.31</a> referansıyla); arsanın amortismana tabi olmaması</td></tr>
+    <tr><td><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%201.pdf" target="_blank" rel="noopener">TMS 1 Finansal Tabloların Sunuluşu</a></td><td>Kısa ve uzun vade ayrımı, karşılaştırmalı dönem. 1 Ocak 2027 ve sonrasında başlayan raporlama dönemlerinde TMS 1 yürürlükten kalkar ve yerini <a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Kirmizi_Kitap/TFRS/TFRS%2018%20.pdf" target="_blank" rel="noopener">TFRS 18 Finansal Tablolarda Sunum ve Açıklama</a> alır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Kirmizi_Kitap/TFRS/TFRS%2018%20.pdf" target="_blank" rel="noopener" title="TFRS 18 – KGK metni">TFRS 18.C1</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Kirmizi_Kitap/TFRS/TFRS%2018%20.pdf" target="_blank" rel="noopener" title="TFRS 18 – KGK metni">TFRS 18.C8</a>; bu dönemlerde kısa ve uzun vade ayrımı <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Kirmizi_Kitap/TFRS/TFRS%2018%20.pdf" target="_blank" rel="noopener" title="TFRS 18 – KGK metni">TFRS 18.101</a>, karşılaştırmalı dönem <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Kirmizi_Kitap/TFRS/TFRS%2018%20.pdf" target="_blank" rel="noopener" title="TFRS 18 – KGK metni">TFRS 18.31–32</a> kapsamındadır.</td></tr>
+    <tr><td><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%207.pdf" target="_blank" rel="noopener">TFRS 7 Finansal Araçlar: Açıklamalar</a></td><td>Vade analizi (<a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.58</a> referansıyla)</td></tr>
+    <tr><td><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2012.pdf" target="_blank" rel="noopener">TMS 12 Gelir Vergileri</a></td><td>Ertelenmiş vergi</td></tr>
+    <tr><td><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2010.pdf" target="_blank" rel="noopener">TMS 10 Raporlama Döneminden Sonraki Olaylar</a></td><td>Dönem sonundan sonraki değişiklikler hesaba alınmaz</td></tr>
+    <tr><td><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2036.pdf" target="_blank" rel="noopener">TMS 36 Varlıklarda Değer Düşüklüğü</a></td><td>Araçta uygulanmaz (<a href="#kapsam-disi">Kapsam dışı olanlar</a>)</td></tr>
+    <tr><td><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2029.pdf" target="_blank" rel="noopener">TMS 29 Yüksek Enflasyonlu Ekonomilerde Finansal Raporlama</a></td><td>Henüz uygulanmaz (<a href="#kapsam-tms29">Enflasyon muhasebesi</a>)</td></tr>
+  </tbody>
+</table></div>
+</section>
+</section>
+
+<section id="temelkavramlar">
+  <h3>Temel Kavramlar</h3>
+
+  <p>Sayfa boyunca kullanılan kavramlar. <abbr title="Sözleşme para birimi">SPB</abbr> sözleşme para birimi, <abbr title="Fonksiyonel para birimi">FPB</abbr> işletmenin fonksiyonel para birimi, <abbr title="Bugünkü değer">BD</abbr> bugünkü değer, <abbr title="Kullanım hakkı varlığı">KHV</abbr> kullanım hakkı varlığı anlamındadır.</p>
+  <div class="note">
+    <strong>Kullanım Hakkı Varlığı (KHV)</strong>
+    <p>Kiracının dayanak varlığı kiralama süresi boyunca kullanma hakkını temsil eden varlık. İlk ölçümde kira yükümlülüğüne başlangıçta veya öncesinde yapılan ödemeler, başlangıç doğrudan maliyetleri ve restorasyon maliyetleri eklenir; alınan teşvikler düşülür <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.24</a>.</p>
+  </div>
+  <div class="note">
+    <strong>Kira Yükümlülüğü</strong>
+    <p>Fiilî başlama tarihinde henüz ödenmemiş kira ödemelerinin bugünkü değeri <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.26</a>. Sonrasında faizle artar, ödemelerle azalır, yeniden ölçümle güncellenir.</p>
+  </div>
+  <div class="table-wrap"><table>
+  <thead><tr><th>Kavram</th><th>Açıklama</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Kiralama</strong></td><td>Bir varlığın kullanımını kontrol etme hakkını belirli bir süre için bedel karşılığında devreden sözleşme veya sözleşmenin bir bölümü <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.9</a>.</td></tr>
+    <tr><td><strong>Dayanak varlık</strong></td><td>Kullanım hakkı kiraya veren tarafından kiracıya devredilen varlık.</td></tr>
+    <tr><td><strong>Fiilî başlama tarihi</strong></td><td>Kiraya verenin varlığı kiracının kullanımına hazır hâle getirdiği tarih. İlk ölçüm bu tarihte yapılır; imza tarihi değildir.</td></tr>
+    <tr><td><strong>Kiralama süresi</strong></td><td>İptal edilemeyen süre; kullanılması makul ölçüde kesin olan uzatma opsiyonu süreleri ve kullanılmaması makul ölçüde kesin olan fesih opsiyonu süreleri eklenir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.18</a>.</td></tr>
+    <tr><td><strong>Uygulanabilir süre</strong></td><td>Sözleşmenin taraflar için bağlayıcı olduğu süre. Kiracı ve kiraya veren önemsiz olmayan bir ceza ödemeden feshedebildiği noktada sona erer <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">B34</a>. Kiralama süresi bunu aşamaz.</td></tr>
+    <tr><td><strong>Makul ölçüde kesin</strong></td><td>Kiracının bir opsiyonu kullanmasını (veya kullanmamasını) ekonomik açıdan teşvik eden bütün olgu ve koşullar değerlendirildiğinde ulaşılan yüksek kesinlik eşiği <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">B37</a>.</td></tr>
+    <tr><td><strong>Kiralamadaki zımni faiz oranı</strong></td><td>Kira ödemeleri ile garanti edilmemiş kalıntı değerin bugünkü değeri toplamını, dayanak varlığın gerçeğe uygun değeri ile kiraya verenin başlangıçtaki doğrudan maliyetlerinin toplamına eşitleyen oran.</td></tr>
+    <tr><td><strong>Alternatif borçlanma faiz oranı</strong></td><td>Kiracının benzer vade ve teminatla, benzer ekonomik ortamda, KHV'ye benzer değerde bir varlık edinmek için borçlansaydı ödeyeceği oran. Zımni oran kolayca belirlenemiyorsa kullanılır.</td></tr>
+    <tr><td><strong>Kalıntı değer garantisi (KDG)</strong></td><td>Varlığın süre sonundaki değerinin belirli bir tutardan az olmayacağına ilişkin kiracı garantisi. Ölçüme garantinin tamamı değil, ödenmesi beklenen tutar girer.</td></tr>
+    <tr><td><strong>Yeniden ölçüm</strong></td><td>Sözleşme şartları değişmeden yükümlülüğün güncellenmesi: süre veya satın alma kararının değişmesi, endeks veya KDG değişimi <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.39–16.43</a>.</td></tr>
+    <tr><td><strong>Kiralama değişikliği</strong></td><td>Kapsamda veya bedelde, orijinal şartlarda olmayan değişiklik; tarafların yeni bir şart üzerinde anlaşması <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.44–16.46</a>.</td></tr>
+    <tr><td><strong>Kısmi kayıt dışı bırakma</strong></td><td>Kapsamı daraltan bir değişiklikte KHV ve yükümlülüğün vazgeçilen kısım oranında azaltılması; farkın kâr veya zarara yazılması <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.46(a)</a>.</td></tr>
+    <tr><td><strong>Parasal / parasal olmayan kalem</strong></td><td>Kira yükümlülüğü parasal kalemdir ve dönem sonu kuruyla çevrilir; KHV parasal olmayan kalemdir ve işlem tarihindeki kurla kalır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2021.pdf" target="_blank" rel="noopener" title="TMS 21 – KGK metni">TMS 21.23</a>.</td></tr>
+  </tbody>
+</table></div>
+</section>
+
+<section id="arac">
+  <h3>Aracın Çalışma Biçimi</h3>
+
+  <p>Araç, kiracı işletmenin kiralamalarını bir raporlama dönemi için TFRS 16'ya göre hesaplar. Kullanıcı Excel şablonunu doldurur ve yükler; araç dosyayı tarayıcıda okur, kontrollerden geçirir, her sözleşmeyi başlangıcından sonuna kadar olay olay hesaplar ve sonucu formüllerle birbirine bağlı bir Excel dosyası olarak verir. Hesaplama tamamen tarayıcıda yapılır: dosya hiçbir sunucuya gönderilmez, ağ çağrısı yapılmaz, kurulum gerekmez.</p>
+  <figure class="schema">
+    <ol class="flow">
+      <li>Excel şablonu<small>Kullanıcı verisi</small></li>
+      <li>Okuyucu<small>Dosyayı açar, türleri çevirir</small></li>
+      <li>Kontrolcü<small>Tutarlılık kontrolleri</small></li>
+      <li>Hesaplayıcı<small>Olay olay ölçüm</small></li>
+      <li>Yazıcı<small>Formüllü Excel çıktısı</small></li>
+    </ol>
+    <figcaption>Zincir tek yönlüdür; bir adım hata verirse sonraki adımlar çalışmaz.</figcaption>
+  </figure>
+<section id="arac-adimlar">
+  <h4>Adımlar ve sorumlulukları</h4>
+<div class="table-wrap"><table>
+  <thead><tr><th>Adım</th><th>Görevi</th><th>Yapmadığı</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Excel şablonu</strong></td><td>Kullanıcı verisini taşır. Açılır listeler, renkli uyarılar ve hücre yardımları girişte yol gösterir.</td><td>Asıl güvence değildir; yapıştırılan veride Excel doğrulaması atlanabilir.</td></tr>
+    <tr><td><strong>Okuyucu</strong></td><td>Dosyayı açar; sütunları 5. satırdaki yapısal kodlardan bulur; değerleri türüne göre çevirir.</td><td>Kontrol yapmaz, değeri düzeltmez, varsayım yapmaz.</td></tr>
+    <tr><td><strong>Kontrolcü</strong></td><td>Genel ve TFRS 16'ya özgü kontrolleri çalıştırır. Hata varsa zincir durur, çıktı üretilmez.</td><td>Veriyi değiştirmez, eksiği tamamlamaz.</td></tr>
+    <tr><td><strong>Hesaplayıcı</strong></td><td>Her sözleşmeyi başlangıcından sonuna olay olay hesaplar; dönem özetini ve muhasebe kayıtlarını üretir.</td><td>Kontrolden kaçmış bir tutarsızlıkta sessizce devam etmez, açıklayıcı bir iç hatayla durur.</td></tr>
+    <tr><td><strong>Yazıcı</strong></td><td>Sonuç Excel'ini formüllerle yazar; formül sonuçlarını hesaplayıcıyla karşılaştırır, fark varsa Hata yazar.</td><td>Muhasebe kararı vermez.</td></tr>
+  </tbody>
+</table></div>
+</section>
+<section id="arac-ilkeler">
+  <h4>Tasarım ilkeleri</h4>
+
+  <ul>
+    <li><strong>Varsayımla düzeltme yok:</strong> metin olarak girilmiş tarih gibi hatalar tahmin edilerek düzeltilmez; hücre adresiyle bildirilir.</li>
+    <li><strong>Yargı kullanıcıdadır:</strong> kiralama süresi, iskonto oranı, değişikliğin niteliği gibi kararlar girdi olarak alınır ve çıktıda görünür. Araç karar vermez, verilen kararı tutarlı uygular.</li>
+    <li><strong>Tek kaynak:</strong> kiralama süresi, bitiş tarihi, muafiyet türü ve ödeme planının açılması tek bir modülde yapılır; kontrolcü ve hesaplayıcı aynı kodu kullanır.</li>
+    <li><strong>Denetlenebilirlik:</strong> çıktıdaki her tutar ya girdidir ya formüldür. Formüller kısa ve tek yönlüdür; hiçbir sayfa kendisinden sonra gelen bir hesabın sonucunu okumaz.</li>
+  </ul>
+</section>
+<section id="arac-teknoloji">
+  <h4>Teknoloji ve kod yapısı</h4>
+
+  <ul>
+    <li><strong>Statik site:</strong> HTML, CSS ve saf JavaScript; çatı (framework), derleme adımı ve sunucu tarafı kod yoktur. Sayfa dosya olarak (file://) açıldığında da çalışır.</li>
+    <li><strong>Excel okuma:</strong> <a href="https://sheetjs.com/" target="_blank" rel="noopener">SheetJS</a> Community Edition. Yalnızca yüklenen dosyayı okumak için kullanılır ve sitenin içinde barındırılır.</li>
+    <li><strong>Excel yazma:</strong> aracın kendi .xlsx yazıcısı. Dosyanın XML'ini doğrudan üretir ve tarayıcının sıkıştırma arayüzüyle (CompressionStream) paketler; formül, biçim, bağlantı, açılır liste ve koşullu biçimlendirme yazabilir. Dış bağımlılığı yoktur.</li>
+    <li><strong>Yazı tipi:</strong> Inter, sitenin içinde barındırılır. Sayfa hiçbir dış adrese istek göndermez.</li>
+    <li><strong>Modüler yapı:</strong> her adım ayrı bir modüldür; girdisini alır, çıktısını döndürür ve diğer modüllerin iç durumuna erişmez. Okuyucu, genel kontroller, tarih işlemleri ve Excel yazıcı bütün araçlarda ortak bir katmandadır; TFRS 16'ya özgü kod ayrı bir klasördedir. Yeni bir araç ortak katmana dokunmadan kendi klasörüyle eklenir.</li>
+    <li><strong>Tanım dosyası:</strong> şablonun sayfaları, alanları, türleri, sınırları ve şartlı zorunlulukları tek bir tanım dosyasında bildirimsel olarak tutulur. Okuyucu, genel kontroller ve bu sayfadaki alan tabloları aynı tanımdan beslenir.</li>
+  </ul>
+</section>
+</section>
+
+<section id="kullanim">
+  <h3>Şablonun Doldurulması</h3>
+
+  <p>Her sayfada 3. satır alan başlığı, 4. satır gereklilik, 5. satır yapısal kod, 6. satırdan itibaren veridir. Her hücrede bir giriş yardımı bulunur; aşağıdaki tablolar bu yardımları standarttaki dayanaklarıyla birlikte verir.</p>
+  <div class="note warn">
+    <strong>Şablonun yapısı değiştirilmemelidir</strong>
+    <p>Sütun eklenmez, silinmez, sırası değiştirilmez; 5. satırdaki yapısal kodlara dokunulmaz; sayfa adları değiştirilmez. Okuyucu sütunları bu kodlardan bulur ve şablon sürümünü (<code>Sablon_Surumu</code>) denetler; farklı sürümdeki şablon reddedilir. Tarihler Excel tarihi olarak girilmelidir: metin olarak yazılmış tarih kabul edilmez.</p>
+  </div>
+<section id="k-a">
+  <h4>A. Başlarken</h4>
+
+  <details class="fold">
+  <summary>Alanlar (A–N sütunları)</summary>
+<div class="table-wrap"><table class="compact alanlar">
+  <thead><tr><th>Sütun</th><th>Alan</th><th>Nasıl girilir?</th></tr></thead>
+  <tbody>
+    <tr><td><code>A</code></td><td><strong>Raporlayan İşletme</strong><br><span class="chip lime">Zorunlu</span><br><small>Metin</small></td><td>Finansal tablolar hazırlamakla yükümlü olan ya da finansal tablolar hazırlamayı seçen işletmedir.</td></tr>
+    <tr><td><code>B</code></td><td><strong>Raporlama Dönemi Başı (Dönem Başı)</strong><br><span class="chip lime">Zorunlu</span><br><small>Tarih</small></td><td>Finansal tabloların hazırlandığı dönemin başlangıç tarihidir.<br>Örneğin 01.01.2026-31.12.2026 dönemi için 01.01.2026.</td></tr>
+    <tr><td><code>C</code></td><td><strong>Raporlama Dönemi Sonu (Dönem Sonu)</strong><br><span class="chip lime">Zorunlu</span><br><small>Tarih</small></td><td>Finansal tabloların hazırlandığı dönemin bitiş tarihidir. Dönem 12 aydan uzun olamaz.<br>Örneğin 01.01.2026-31.12.2026 dönemi için 31.12.2026.</td></tr>
+    <tr><td><code>D</code></td><td><strong>İşletmenin Fonksiyonel Para Birimi</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td>Raporlayan işletmenin fonksiyonel para birimi. Çevrimler, değerlemeler bu para birimine göre yapılır ve rapor sonuçları bu para biriminde gösterilir.</td></tr>
+    <tr><td><code>E</code></td><td><strong>Kısa Vadeli Kiralama Muafiyeti Uygulaması</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td>Kiralama süresi 12 ay veya daha kısa olan ve satın alma opsiyonu içermeyen sözleşmeler için isteğe bağlı muafiyettir. TFRS 16&#x27;da varlık sınıfı bazında seçilir; bu araçta seçim tüm varlık sınıflarına uygulanır.</td></tr>
+    <tr><td><code>F</code></td><td><strong>Düşük Değer Muafiyeti Uygulaması</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td>Dayanak varlığın yeni hâldeki değeri düşük olan kiralamalar için isteğe bağlı muafiyettir. Her sözleşme için ayrı seçilir (Kiralamalar sayfasında). Eşik bir sonraki sütunda belirlenir.</td></tr>
+    <tr><td><code>G</code></td><td><strong>Düşük Değer Eşiği (Fonksiyonel Para Birimi)</strong><br><span class="chip amber">Şartlı</span><br><small>Sayı (en az 0)</small></td><td>Varlığın yeni hâldeki değeri bu eşiğin altındaysa düşük değerli sayılır. Standart kesin bir eşik koymaz; gerekçeler bölümünde (BC100) 5.000 ABD doları civarı bir değer örnek olarak anılır. Eşik muhasebe politikasında belirlenir.<br><small><strong>Zorunlu olduğu durum:</strong> «Düşük Değer Muafiyeti Uygulaması» = Evet ise</small></td></tr>
+    <tr><td><code>H</code></td><td><strong>TRY için TMS-29 Enflasyon Muh. Uygulaması</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td>TMS 29 henüz desteklenmez; yalnızca Hayır seçilebilir. Ayrıntı: <a href="#kapsam-tms29">Enflasyon muhasebesi</a>.</td></tr>
+    <tr><td><code>I</code></td><td><strong>Ertelenmiş Vergi Hesaplaması</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td>Ertelenmiş vergi, varlık ve yükümlülüklerin defter değerleri ile vergiye esas değerleri arasındaki geçici farklar üzerinden hesaplanır.</td></tr>
+    <tr><td><code>J</code></td><td><strong>Ertelenmiş Vergi Oranı</strong><br><span class="chip amber">Şartlı</span><br><small>Yüzde</small></td><td>Geçici farkların kapanacağı dönemlerde uygulanması beklenen, dönem sonu itibarıyla yasalaşmış veya fiilen yasalaşmış vergi oranıdır (Türkiye&#x27;de genellikle kurumlar vergisi oranı). Hücre yüzde biçimlidir: %25 için 25 yazılır.<br><small><strong>Zorunlu olduğu durum:</strong> «Ertelenmiş Vergi Hesaplaması» = Evet ise</small></td></tr>
+    <tr><td><code>K</code></td><td><strong>Tüm Varlık Sınıfları için KHV Ölçüm Modeli</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td>TFRS-16 kapsamında kiralanan varlıkların gruplandırıldığı tüm dayanak varlık sınıfları (örneğin binalar, araçlar, makineler, IT ekipmanları) için Kullanım Hakkı Varlığı&#x27;nın (KHV) sonraki ölçümünde esas alınacak modeldir.</td></tr>
+    <tr><td><code>L</code></td><td><strong>Tüm Varlık Sınıfları için Amortisman Yöntemi</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td>KHV&#x27;nin giderleştirilme yöntemidir. Amortisman süresi kiralama süresi ile faydalı ömürden kısa olanıdır; mülkiyet devri veya kullanılacak satın alma opsiyonu varsa faydalı ömürdür. Araçta yalnızca doğrusal yöntem uygulanır.</td></tr>
+    <tr><td><code>M</code></td><td><strong>Hesaplama Yaklaşımı Esası</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td>Faiz ve iskonto hesabında kullanılan gün sayım kuralıdır. Fiili/365 Sabit: iki tarih arasındaki gerçek gün sayısı 365&#x27;e bölünür (artık yıllarda da 365).</td></tr>
+    <tr><td><code>N</code></td><td><strong>İlave Notlar / Referanslar</strong><br><span class="chip gray">Opsiyonel</span><br><small>Metin</small></td><td>Serbest notlar. Hesaplamada kullanılmaz.</td></tr>
+  </tbody>
+</table></div>
+</details>
+</section>
+<section id="k-b">
+  <h4>B. Kiralamalar</h4>
+
+  <details class="fold">
+  <summary>Alanlar (A–AI sütunları)</summary>
+<div class="table-wrap"><table class="compact alanlar">
+  <thead><tr><th>Sütun</th><th>Alan</th><th>Nasıl girilir?</th></tr></thead>
+  <tbody>
+    <tr><td><code>A</code></td><td><strong>Sözleşme No.</strong><br><span class="chip lime">Zorunlu</span><br><small>Metin (benzersiz)</small></td><td>Sözleşmeyi tanımlayan, diğer sayfalara bağlayan benzersiz (unique) numara veya koddur. Bu sayfadaki her satır bir sözleşmeyi temsil eder.</td></tr>
+    <tr><td><code>B</code></td><td><strong>Sözleşme Adı</strong><br><span class="chip lime">Zorunlu</span><br><small>Metin</small></td><td>Sözleşmeyi tanımlayan isimdir. Rapor çıktısında sözleşmeyi tanımlamak için kullanılır. Bulunmaması durumunda veya kolaylaştırıcı olması amacıyla Sözleşme No. bu alanda da kullanılabilir.</td></tr>
+    <tr><td><code>C</code></td><td><strong>Kiraya Verenin Adı / Unvanı</strong><br><span class="chip gray">Opsiyonel</span><br><small>Metin</small></td><td>Sözleşmenin diğer tarafına (kiraya veren) ait kısa bilgidir.</td></tr>
+    <tr><td><code>D</code></td><td><strong>Varlık Sınıfı</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td>Varlık sınıfı, benzer niteliğe ve işletme faaliyetlerindeki kullanıma sahip dayanak varlıkların gruplandırılmasıyla oluşturulan kategoridir. Bu alandaki seçime göre kiralama, sonuç raporunda ilgili grup bakiyesine dahil edilir.</td></tr>
+    <tr><td><code>E</code></td><td><strong>Varlık Açıklaması / Detayı</strong><br><span class="chip gray">Opsiyonel</span><br><small>Metin</small></td><td>Raporlayan işletmenin varlığa ilişkin açıklaması/detayıdır. Kiralamaya konu varlığın kullanım amacı, adresi, plakası vb. olabilir.</td></tr>
+    <tr><td><code>F</code></td><td><strong>Sözleşme Para Birimi</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td>Sözleşmenin para birimidir. Bu sözleşmeye ait tüm tutarlar (bu sayfada ve Ödemeler sayfasında) bu para biriminde girilir.</td></tr>
+    <tr><td><code>G</code></td><td><strong>İmzalı Sözleşme PDF Referansı</strong><br><span class="chip gray">Opsiyonel</span><br><small>Metin</small></td><td>Sözleşmenin imzalı kopyalarının PDF referansıdır. Denetim ve takip amacıyla kullanılır.</td></tr>
+    <tr><td><code>H</code></td><td><strong>Düşük Değer Muafiyeti Kapsamında mı?</strong><br><span class="chip amber">Şartlı</span><br><small>Liste</small></td><td>Dayanak varlığın YENİ hâldeki değeri Başlarken&#x27;deki eşiğin altındaysa Evet seçilir. Evet ise sözleşme bilançoya alınmaz, kira gideri doğrusal yazılır. Başlarken&#x27;de muafiyet Hayır ise Evet seçilemez.<br><small><strong>Zorunlu olduğu durum:</strong> «Düşük Değer Muafiyeti Uygulaması» = Evet ise</small></td></tr>
+    <tr><td><code>I</code></td><td><strong>Kiralamanın Fiilen Başladığı Tarih</strong><br><span class="chip lime">Zorunlu</span><br><small>Tarih</small></td><td>Kiraya verenin varlığı kiracının kullanımına hazır hale getirdiği tarihtir (imza tarihi değildir). TFRS16&#x27;ya geçişten önce başlamış sözleşmelerde geçiş tarihini girin; ödemeler olarak kalan ödemeleri, oran olarak geçişteki oranı kullanın.</td></tr>
+    <tr><td><code>J</code></td><td><strong>Sözleşme Süre Tipi</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td><strong>Süreli:</strong> sözleşmenin belirli bir süresi veya bitiş tarihi var. <strong>Süresiz:</strong> belirli bir süre yok ya da her iki taraf da istediği zaman önemli bir ceza ödemeden feshedebiliyor. Süresiz sözleşmede kiralama süresi, sözleşmenin uygulanabilir olduğu süreyi aşamaz <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">B34</a>; ayrıntı için <a href="#y-sure">kiralama süresi</a> bölümüne bakınız.</td></tr>
+    <tr><td><code>K</code></td><td><strong>Sözleşme Süresi (Ay)</strong><br><span class="chip amber">Şartlı</span><br><small>Tam sayı (en az 1, en çok 1200)</small></td><td>Başlangıçtan itibaren sözleşmedeki esas süredir. Uzatma opsiyonları dahil edilmez. Süresiz sözleşmelerde bu alan boş bırakılır.<br><small><strong>Zorunlu olduğu durum:</strong> «Sözleşme Süre Tipi» = Süreli ise</small></td></tr>
+    <tr><td><code>L</code></td><td><strong>Kiracının Erken Fesih Hakkı Var Mı?</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td>Kiracının tek taraflı fesih hakkı. Yalnızca kiraya verenin fesih hakkı varsa kiralama süresi etkilenmez <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">B35</a> ve bu alan Hayır olarak girilir. Her iki taraf da önemsiz olmayan bir ceza ödemeden feshedebiliyorsa sözleşme o noktadan sonra uygulanabilir değildir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">B34</a>; bu durumda kullanım süresi o noktayı aşmayacak şekilde girilir.</td></tr>
+    <tr><td><code>M</code></td><td><strong>En Erken Fesih Yapılabilecek Ay (İhbar Süresi Dahil)</strong><br><span class="chip amber">Şartlı</span><br><small>Tam sayı (en az 1, en çok 1200)</small></td><td>Başlangıçtan itibaren, ihbar süresi dahil, en erken sözleşmenin feshedilebileceği ay. Süreli sözleşmelerde, sözleşme süresinden kısa olmalıdır.<br><small><strong>Zorunlu olduğu durum:</strong> «Kiracının Erken Fesih Hakkı Var Mı?» = Evet veya «Sözleşme Süre Tipi» = Süresiz ise</small></td></tr>
+    <tr><td><code>N</code></td><td><strong>Uzatma Hariç Makul Ölçüde Kesin Kullanım Süresi (Ay)</strong><br><span class="chip amber">Şartlı</span><br><small>Tam sayı</small></td><td>Fesih hakkı dikkate alınarak varlığın makul ölçüde kesin olarak kullanılacağı süre (uzatmalar hariç), başlangıçtan itibaren ay olarak. Değerlendirmede sözleşme cezası, söküm edilemeyen tadilatlar, taşınma maliyeti ve varlığın faaliyet için önemi gibi ekonomik teşvikler dikkate alınır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">B37</a>. Yönetimin niyeti tek başına yeterli değildir. Süre, sözleşmenin uygulanabilir olduğu süreyi aşamaz <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">B34</a>.<br><small><strong>Zorunlu olduğu durum:</strong> «Kiracının Erken Fesih Hakkı Var Mı?» = Evet veya «Sözleşme Süre Tipi» = Süresiz ise</small></td></tr>
+    <tr><td><code>O</code></td><td><strong>Sözleşmede Uzatma Opsiyonu (Ay)</strong><br><span class="chip gray">Opsiyonel</span><br><small>Tam sayı (en az 0, en çok 1200)</small></td><td>Sözleşmede kiracıya tanınan toplam uzatma süresidir. Süresiz sözleşmelerde girilmez.</td></tr>
+    <tr><td><code>P</code></td><td><strong>Makul Ölçüde Kesin Kullanılacak Uzatma Opsiyonu (Ay)</strong><br><span class="chip amber">Şartlı</span><br><small>Tam sayı (en az 0)</small></td><td>Uzatma opsiyonunun makul ölçüde kesin kullanılacak kısmıdır. Makul ölçüde kesin kullanım süresine eklenerek TFRS-16&#x27;ya göre kiralama süresi bulunur.<br><small><strong>Zorunlu olduğu durum:</strong> «Sözleşmede Uzatma Opsiyonu» &gt; 0 ise</small></td></tr>
+    <tr><td><code>Q</code></td><td><strong>Kiralama Süresi (Ay) (Otomatik)</strong><br><span class="chip blue">Otomatik</span><br><small>Formül (en az 1)</small></td><td>Otomatik: fesih hakkı varsa makul ölçüde kesin kullanım süresi, yoksa sözleşme süresi + makul ölçüde kesin uzatma. Kontrol amaçlıdır; motor kendisi yeniden hesaplar.</td></tr>
+    <tr><td><code>R</code></td><td><strong>Süre Değerlendirmesine Esas Yargı/Karar Referansı</strong><br><span class="chip gray">Opsiyonel</span><br><small>Metin</small></td><td>Değerlendirilerek sonuca ulaşılan süreye ilişkin kararlara esas hesaplama, toplantı notu, değerlendirme raporu gibi belgelerin referansıdır. Denetim ve takip amacıyla kullanılır.</td></tr>
+    <tr><td><code>S</code></td><td><strong>Başlangıç Doğrudan Maliyetleri</strong><br><span class="chip gray">Opsiyonel</span><br><small>Sayı (en az 0)</small></td><td>Kiralama elde edilmeseydi katlanılmayacak ek maliyetlerdir (ör. emlakçı komisyonu). Sözleşme para birimine çevrilerek girilir. KHV&#x27;ye eklenir.</td></tr>
+    <tr><td><code>T</code></td><td><strong>Başlangıçtan Önce Ödenmiş Kira (Ödemeler sayfasına ayrıca girilmez)</strong><br><span class="chip gray">Opsiyonel</span><br><small>Sayı (en az 0)</small></td><td>Kiralama başlangıcından ÖNCE ödenmiş kira (ör. imzada ödenen ilk ay kirası). Ödemeler sayfasına ayrıca girilmez; plan bir sonraki dönemden başlar. Depozito girilmez. KHV&#x27;ye eklenir.</td></tr>
+    <tr><td><code>U</code></td><td><strong>Başlangıçta Alınmış Teşvikler</strong><br><span class="chip gray">Opsiyonel</span><br><small>Sayı (en az 0)</small></td><td>Başlangıçta ya da öncesinde kiraya verenden alınmış teşviklerdir; KHV&#x27;den düşülür. İleride alınacak teşvik buraya girilmez; ilgili ödemeden düşülerek Ödemeler sayfasına net tutarla girilir.</td></tr>
+    <tr><td><code>V</code></td><td><strong>Restorasyon ve Söküm Maliyetlerinin Nominal Değeri</strong><br><span class="chip gray">Opsiyonel</span><br><small>Sayı (en az 0)</small></td><td>Sözleşme sonunda varlığı eski haline getirme/söküm maliyetinin, gerçekleşeceği tarihteki tahmini nominal tutarıdır.</td></tr>
+    <tr><td><code>W</code></td><td><strong>Restorasyon ve Söküm Tarihi</strong><br><span class="chip amber">Şartlı</span><br><small>Tarih</small></td><td>Sözleşme sonunda varlığı eski haline getirme/söküm maliyetinin, gerçekleşeceği tahmini tarihtir.<br><small><strong>Zorunlu olduğu durum:</strong> «Restorasyon ve Söküm Maliyetlerinin Nominal Değeri» &gt; 0 ise</small></td></tr>
+    <tr><td><code>X</code></td><td><strong>Restorasyon ve Söküm Yıllık İskonto Oranı</strong><br><span class="chip amber">Şartlı</span><br><small>Yüzde</small></td><td>TMS 37 karşılık iskonto oranı (vergi öncesi, riskleri yansıtan). Hücre yüzde biçimlidir: %8 için 8 yazılır.<br><small><strong>Zorunlu olduğu durum:</strong> «Restorasyon ve Söküm Maliyetlerinin Nominal Değeri» &gt; 0 ise</small></td></tr>
+    <tr><td><code>Y</code></td><td><strong>İskonto Oranı</strong><br><span class="chip amber">Şartlı</span><br><small>Liste</small></td><td>Zımni faiz oranı kolayca belirlenebiliyorsa zımni faiz oranı, belirlenemiyorsa alternatif borçlanma faiz oranı kullanılır. Muaf sözleşmelerde boş bırakılabilir.<br><small><strong>Zorunlu olduğu durum:</strong> Sözleşme muaf değilse (düşük değerli veya kısa vadeli değilse)</small></td></tr>
+    <tr><td><code>Z</code></td><td><strong>Yıllık İskonto Oranı (%)</strong><br><span class="chip amber">Şartlı</span><br><small>Yüzde</small></td><td>Yıllık efektif oran; sözleşme para birimi ve süresiyle uyumlu olmalıdır. Hücre yüzde biçimlidir: %10 için 10 yazılır. Muaf sözleşmelerde boş bırakılabilir.<br><small><strong>Zorunlu olduğu durum:</strong> Sözleşme muaf değilse</small></td></tr>
+    <tr><td><code>AA</code></td><td><strong>İskonto Oranı Değerlendirmesine Esas Yargı/Karar Referansı</strong><br><span class="chip gray">Opsiyonel</span><br><small>Metin</small></td><td>Yıllık iskonto oranının belirlenmesine ilişkin çalışmanın veya kararın referansıdır. Denetim ve takip amacıyla kullanılır.</td></tr>
+    <tr><td><code>AB</code></td><td><strong>Satınalma Opsiyonu Var mı?</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td>Sözleşmede kiracıya varlığı satın alma hakkı veren bir opsiyon varsa, kullanılması kesin olmasa da Evet seçilir. Opsiyon varsa sözleşme kısa vadeli muafiyetten yararlanamaz (TFRS 16 Ek A). Bedel, yalnızca kullanılması kesinse sağdaki sütuna girilir.</td></tr>
+    <tr><td><code>AC</code></td><td><strong>Kullanılacak Satınalma Opsiyonu Bedeli</strong><br><span class="chip gray">Opsiyonel</span><br><small>Sayı (en az 0)</small></td><td>Yalnızca kullanılması makul ölçüde kesin olan satın alma opsiyonunun bedeli girilir; kira yükümlülüğüne dahil edilir (TFRS 16.27(d)). Opsiyon var ama kullanılması kesin değilse boş bırakılır. Girilirse soldaki sütun Evet olmalıdır.</td></tr>
+    <tr><td><code>AD</code></td><td><strong>Satınalma Opsiyonunun Kullanılacağı Tarih</strong><br><span class="chip amber">Şartlı</span><br><small>Tarih</small></td><td>Kullanılması makul ölçüde kesin olan satın alma opsiyonunun kullanılacağı tarihtir. Kiralama süresi içinde olmalıdır.<br><small><strong>Zorunlu olduğu durum:</strong> «Kullanılacak Satınalma Opsiyonu Bedeli» &gt; 0 ise</small></td></tr>
+    <tr><td><code>AE</code></td><td><strong>Kalıntı Değer Garantisi Kapsamında Ödenmesi Beklenen Tutar</strong><br><span class="chip gray">Opsiyonel</span><br><small>Sayı (en az 0)</small></td><td>Garantinin tamamı değil, garanti kapsamında ödenmesi BEKLENEN tutardır. (Garanti tutarı − Beklenen kalıntı değer).</td></tr>
+    <tr><td><code>AF</code></td><td><strong>Erken Fesih Sebebiyle Ödenecek Ceza</strong><br><span class="chip gray">Opsiyonel</span><br><small>Sayı (en az 0)</small></td><td>Kiralama süresi erken feshi yansıtıyorsa (Erken fesih yapılacaksa) ödenecek cezanın sözleşme para birimindeki tutarıdır.</td></tr>
+    <tr><td><code>AG</code></td><td><strong>Süre Sonunda Mülkiyet Devri</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td>Kiralama süresi sonunda dayanak varlığın mülkiyeti kiracıya geçiyorsa Evet seçilir. Evet ise amortisman faydalı ömür üzerinden yapılır.</td></tr>
+    <tr><td><code>AH</code></td><td><strong>Varlığın Faydalı Ömrü (Ay)</strong><br><span class="chip amber">Şartlı</span><br><small>Tam sayı (en az 1, en çok 2400)</small></td><td>Varlığın kiralama başlangıcından itibaren faydalı ömrü (ay). Mülkiyet devri varsa veya satın alma opsiyonunun kullanılması makul ölçüde kesinse zorunludur; amortisman faydalı ömür boyunca ayrılır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.32</a>. Arsa ve arazilerde girilmez; mülkiyeti geçen arsada amortisman ayrılmaz. Diğer durumlarda opsiyoneldir: girilirse kiralama süresi ile faydalı ömürden hangisi önce biterse amortisman o tarihe kadar ayrılır.<br><small><strong>Zorunlu olduğu durum:</strong> («Süre Sonunda Mülkiyet Devri» = Evet veya «Kullanılacak Satınalma Opsiyonu Bedeli» &gt; 0) ve «Varlık Sınıfı» ≠ Arsa ve Araziler ise</small></td></tr>
+    <tr><td><code>AI</code></td><td><strong>İlave Notlar / Referanslar</strong><br><span class="chip gray">Opsiyonel</span><br><small>Metin</small></td><td>Serbest notlar. Hesaplamada kullanılmaz.</td></tr>
+  </tbody>
+</table></div>
+</details>
+  <div class="note info">
+    <strong>Başlangıçtaki ödemeler nereye girilir?</strong>
+    <p>Kiralama başlangıcından <em>önce</em> ödenmiş kira B sayfasına (Başlangıçtan Önce Ödenmiş Kira) girilir ve D sayfasına ayrıca girilmez. Başlangıç <em>gününde</em> yapılan ödeme ise D sayfasında, ilk ödeme tarihi başlangıç günü olacak şekilde girilir; araç bu ödemeyi yükümlülüğe katmaz, KHV'ye ekler <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.24(b)</a>. İkisini birden girmek ilk kiranın iki kez sayılmasına yol açar; <code>ilk_kira_cift</code> bunu uyarır. Depozito kira ödemesi değildir, girilmez.</p>
+  </div>
+</section>
+<section id="k-c">
+  <h4>C. Değişiklikler</h4>
+
+  <details class="fold">
+  <summary>Alanlar (A–X sütunları)</summary>
+<div class="table-wrap"><table class="compact alanlar">
+  <thead><tr><th>Sütun</th><th>Alan</th><th>Nasıl girilir?</th></tr></thead>
+  <tbody>
+    <tr><td><code>A</code></td><td><strong>Değişen Sözleşme No.</strong><br><span class="chip lime">Zorunlu</span><br><small>Metin (benzersiz)</small></td><td>Değişikliğe konu sözleşmenin numarasıdır; Kiralamalar sayfasında bulunmalıdır. Kısa vadeli veya düşük değerli (muaf) sözleşmeye değişiklik girilmez.</td></tr>
+    <tr><td><code>B</code></td><td><strong>Değişen Sözleşme Adı</strong><br><span class="chip blue">Otomatik</span><br><small>Formül</small></td><td>Sözleşme No.&#x27;nun Kiralamalar&#x27;daki adı otomatik olarak gelir. Bilgilendirme ve kontrol amaçlıdır.</td></tr>
+    <tr><td><code>C</code></td><td><strong>Değişiklik Türü</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td>Sözleşme Değişikliği: taraflar kapsam, süre veya bedelde yeni bir şart üzerinde anlaştı. Yeniden Ölçüm: şartlar aynı; bir olay, mevcut opsiyonun kullanımı veya endeks değişimi ölçümü değiştiriyor.</td></tr>
+    <tr><td><code>D</code></td><td><strong>Değişiklik Detayı</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td>Seçilen türe göre listelenir. Doldurulacak alanlar detaya göre değişir: zorunlu alan boşsa veya girilmemesi gereken alan doluysa hücre kırmızı yanar.</td></tr>
+    <tr><td><code>E</code></td><td><strong>Değişiklik Türüne İlişkin Yargı/Karar Referansı</strong><br><span class="chip gray">Opsiyonel</span><br><small>Metin</small></td><td>Değişikliğe ilişkin ek protokol, değerlendirme veya karar belgesinin referansıdır. Denetim ve takip amacıyla kullanılır.</td></tr>
+    <tr><td><code>F</code></td><td><strong>Ölçüm Tarihi</strong><br><span class="chip lime">Zorunlu</span><br><small>Tarih</small></td><td>Sözleşme değişikliğinde tarafların anlaştığı tarih; yeniden ölçümde tetikleyen olayın tarihi; tamamen fesihte varlığın iade edildiği tarih.</td></tr>
+    <tr><td><code>G</code></td><td><strong>Değişiklik Sırası (Ödeme Planı Versiyonu)</strong><br><span class="chip blue">Otomatik</span><br><small>Formül (en az 1)</small></td><td>Otomatik: sözleşmenin değişiklikleri ölçüm tarihine göre sıralanır. Ödemeler sayfasında bu değişiklikten sonraki ödemeler bu versiyon numarasıyla girilir.</td></tr>
+    <tr><td><code>H</code></td><td><strong>Revize Yıllık İskonto Oranı</strong><br><span class="chip amber">Şartlı</span><br><small>Yüzde</small></td><td>Ölçüm tarihindeki alternatif borçlanma (veya zımni) faiz oranıdır. Endeks güncellemesi, KDG değişimi ve tamamen fesihte girilmez; bu durumlarda mevcut oran kullanılır. Hücre yüzde biçimlidir: %10 için 10 yazılır.<br><small><strong>Zorunlu olduğu durum:</strong> Değişiklik detayına göre (matris)</small></td></tr>
+    <tr><td><code>I</code></td><td><strong>Yeni Sözleşme Süresi (Ay)</strong><br><span class="chip amber">Şartlı</span><br><small>Tam sayı (en az 1, en çok 1200)</small></td><td>Değişiklik sonrası sözleşme süresi; kiralamanın İLK başlangıç tarihinden itibaren TOPLAM ay. Boşsa önceki değer geçerlidir. Süreyi kısaltan değişiklik yalnızca Süre Kısaltma detayıyla girilir; başka değişiklikle birlikte kısalma bu sürümde desteklenmez.<br><small><strong>Zorunlu olduğu durum:</strong> Süre Uzatma, Süre Kısaltma</small></td></tr>
+    <tr><td><code>J</code></td><td><strong>Yeni: Kiracının Erken Fesih Hakkı Var Mı?</strong><br><span class="chip gray">Opsiyonel</span><br><small>Liste</small></td><td>Değişiklik sonrası kiracının erken fesih hakkı. Yalnızca değiştiyse doldurulur; boşsa önceki değer geçerlidir.</td></tr>
+    <tr><td><code>K</code></td><td><strong>Yeni: En Erken Fesih Yapılabilecek Ay</strong><br><span class="chip amber">Şartlı</span><br><small>Tam sayı (en az 1, en çok 1200)</small></td><td>Değişiklik sonrası en erken fesih ayı; ilk başlangıçtan itibaren toplam ay (ihbar süresi dahil). Erken fesih hakkı varsa zorunludur.<br><small><strong>Zorunlu olduğu durum:</strong> Erken fesih hakkı varsa (süre ve kapsam türlerinde)</small></td></tr>
+    <tr><td><code>L</code></td><td><strong>Yeni: Uzatma Hariç Makul Ölçüde Kesin Kullanım Süresi (Ay)</strong><br><span class="chip amber">Şartlı</span><br><small>Tam sayı</small></td><td>Değişiklik sonrası uzatma hariç makul ölçüde kesin kullanım süresi; ilk başlangıçtan itibaren toplam ay. Erken fesih hakkı varsa zorunludur. Yeni sözleşme süresinden uzun olamaz.<br><small><strong>Zorunlu olduğu durum:</strong> Erken fesih hakkı varsa; Süre Yeniden Değerlendirmede L veya N</small></td></tr>
+    <tr><td><code>M</code></td><td><strong>Yeni: Sözleşmede Uzatma Opsiyonu (Ay)</strong><br><span class="chip gray">Opsiyonel</span><br><small>Tam sayı (en az 0, en çok 1200)</small></td><td>Değişiklik sonrası sözleşmedeki toplam uzatma opsiyonu (ay). Yalnızca değiştiyse doldurulur; boşsa önceki değer geçerlidir.</td></tr>
+    <tr><td><code>N</code></td><td><strong>Yeni: Makul Ölçüde Kesin Kullanılacak Uzatma (Ay)</strong><br><span class="chip amber">Şartlı</span><br><small>Tam sayı (en az 0)</small></td><td>Değişiklik sonrası makul ölçüde kesin kullanılacak uzatma (ay). Uzatma opsiyonu varsa zorunludur, opsiyondan büyük olamaz. Erken fesih makul ölçüde kesinse 0 olmalıdır.<br><small><strong>Zorunlu olduğu durum:</strong> Uzatma opsiyonu varsa (süre ve kapsam türlerinde); Süre Yeniden Değerlendirmede L veya N</small></td></tr>
+    <tr><td><code>O</code></td><td><strong>Azalan Kapsam Oranı</strong><br><span class="chip amber">Şartlı</span><br><small>Yüzde</small></td><td>Vazgeçilen kapsamın oranıdır (0 ile 1 arası). Örn. 1.000 m²&#x27;nin 400 m²&#x27;si iade edildiyse %40. KHV ve yükümlülük bu oranda azaltılır. Süre kısaltmada girilmez; motor kalan süreye göre hesaplar.<br><small><strong>Zorunlu olduğu durum:</strong> Kapsam Azalışı ise</small></td></tr>
+    <tr><td><code>P</code></td><td><strong>Kapsam Oranının Dayanağı</strong><br><span class="chip amber">Şartlı</span><br><small>Metin</small></td><td>Kapsam oranının nasıl belirlendiği. Örn. &#x27;400 m² / 1.000 m²&#x27;.<br><small><strong>Zorunlu olduğu durum:</strong> Kapsam Azalışı ise</small></td></tr>
+    <tr><td><code>Q</code></td><td><strong>Fesih Bedeli / Cezası</strong><br><span class="chip amber">Şartlı</span><br><small>Sayı (en az 0)</small></td><td>Tamamen fesihte ödenen fesih bedeli veya cezası (sözleşme para biriminde; yoksa 0). Süre yeniden değerlendirmesinde, fesih opsiyonu artık kullanılacaksa ödenecek ceza.<br><small><strong>Zorunlu olduğu durum:</strong> Tamamen Fesih ise (yoksa 0)</small></td></tr>
+    <tr><td><code>R</code></td><td><strong>İlave Başlangıç Doğrudan Maliyetleri</strong><br><span class="chip gray">Opsiyonel</span><br><small>Sayı (en az 0)</small></td><td>Değişiklik için katlanılan ek doğrudan maliyetler (ör. komisyon), sözleşme para biriminde. KHV&#x27;ye eklenir.</td></tr>
+    <tr><td><code>S</code></td><td><strong>Satın Alma Opsiyonu Kullanılacak Mı?</strong><br><span class="chip amber">Şartlı</span><br><small>Liste</small></td><td>Satın alma opsiyonunun kullanılması artık makul ölçüde kesin mi? Evet ise bedel ve tarih zorunludur; Hayır ise daha önce dahil edilen opsiyon ölçümden çıkarılır.<br><small><strong>Zorunlu olduğu durum:</strong> Satın Alma Opsiyonunun Yeniden Değerlendirilmesi ise</small></td></tr>
+    <tr><td><code>T</code></td><td><strong>Satın Alma Opsiyonu Bedeli</strong><br><span class="chip amber">Şartlı</span><br><small>Sayı (en az 0)</small></td><td>Kullanılacak satın alma opsiyonunun bedeli (sözleşme para biriminde).<br><small><strong>Zorunlu olduğu durum:</strong> «Satın Alma Opsiyonu Kullanılacak Mı?» = Evet ise</small></td></tr>
+    <tr><td><code>U</code></td><td><strong>Satın Alma Opsiyonu Kullanım Tarihi</strong><br><span class="chip amber">Şartlı</span><br><small>Tarih</small></td><td>Satın alma opsiyonunun kullanılacağı tarih. Ölçüm tarihinden sonra olmalıdır.<br><small><strong>Zorunlu olduğu durum:</strong> «Satın Alma Opsiyonu Kullanılacak Mı?» = Evet ise</small></td></tr>
+    <tr><td><code>V</code></td><td><strong>Yeni Faydalı Ömür (Ay)</strong><br><span class="chip amber">Şartlı</span><br><small>Tam sayı (en az 1, en çok 2400)</small></td><td>Değişiklik sonrası faydalı ömür; ilk başlangıçtan itibaren toplam ay. Satın alma opsiyonu kullanılacaksa zorunludur.<br><small><strong>Zorunlu olduğu durum:</strong> «Satın Alma Opsiyonu Kullanılacak Mı?» = Evet ise</small></td></tr>
+    <tr><td><code>W</code></td><td><strong>Yeni KDG Kapsamında Ödenmesi Beklenen Tutar</strong><br><span class="chip amber">Şartlı</span><br><small>Sayı (en az 0)</small></td><td>Kalıntı değer garantisi kapsamında ödenmesi BEKLENEN yeni tutar (garanti tutarı − beklenen kalıntı değer). İskonto oranı değişmez.<br><small><strong>Zorunlu olduğu durum:</strong> KDG Tutar Değişimi ise</small></td></tr>
+    <tr><td><code>X</code></td><td><strong>İlave Notlar / Referanslar</strong><br><span class="chip gray">Opsiyonel</span><br><small>Metin</small></td><td>Serbest notlar. Hesaplamada kullanılmaz.</td></tr>
+  </tbody>
+</table></div>
+</details>
+  <h5>Değişiklik matrisi</h5>
+  <p>Her değişiklik detayı için H–W sütunlarından hangilerinin doldurulacağı:</p>
+  <div class="table-wrap sticky-first"><table class="compact wide">
+  <thead><tr><th>Değişiklik detayı</th><th><code>H</code></th><th><code>I</code></th><th><code>J</code></th><th><code>K</code></th><th><code>L</code></th><th><code>M</code></th><th><code>N</code></th><th><code>O</code></th><th><code>P</code></th><th><code>Q</code></th><th><code>R</code></th><th><code>S</code></th><th><code>T</code></th><th><code>U</code></th><th><code>V</code></th><th><code>W</code></th></tr></thead>
+  <tbody>
+    <tr><td>Bedel değişikliği</td><td><span class="chip lime">Z</span></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><span class="chip gray">O</span></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>Süre Uzatma</td><td><span class="chip lime">Z</span></td><td><span class="chip lime">Z</span></td><td><span class="chip gray">O</span></td><td><span class="chip amber">Ş</span></td><td><span class="chip amber">Ş</span></td><td><span class="chip gray">O</span></td><td><span class="chip amber">Ş</span></td><td>—</td><td>—</td><td>—</td><td><span class="chip gray">O</span></td><td>—</td><td>—</td><td>—</td><td><span class="chip gray">O</span></td><td>—</td></tr>
+    <tr><td>Süre Kısaltma</td><td><span class="chip lime">Z</span></td><td><span class="chip lime">Z</span></td><td><span class="chip gray">O</span></td><td><span class="chip amber">Ş</span></td><td><span class="chip amber">Ş</span></td><td><span class="chip gray">O</span></td><td><span class="chip amber">Ş</span></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>Kapsam azalışı</td><td><span class="chip lime">Z</span></td><td><span class="chip gray">O</span></td><td><span class="chip gray">O</span></td><td><span class="chip amber">Ş</span></td><td><span class="chip amber">Ş</span></td><td><span class="chip gray">O</span></td><td><span class="chip amber">Ş</span></td><td><span class="chip lime">Z</span></td><td><span class="chip lime">Z</span></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>Kapsam Artışı</td><td><span class="chip lime">Z</span></td><td><span class="chip gray">O</span></td><td><span class="chip gray">O</span></td><td><span class="chip amber">Ş</span></td><td><span class="chip amber">Ş</span></td><td><span class="chip gray">O</span></td><td><span class="chip amber">Ş</span></td><td>—</td><td>—</td><td>—</td><td><span class="chip gray">O</span></td><td>—</td><td>—</td><td>—</td><td><span class="chip gray">O</span></td><td>—</td></tr>
+    <tr><td>Tamamen fesih</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><span class="chip lime">Z</span></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>Endeks güncellemesi</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>Süre yeniden değerlendirmesi</td><td><span class="chip lime">Z</span></td><td><span class="chip gray">O</span></td><td><span class="chip gray">O</span></td><td><span class="chip amber">Ş</span></td><td><span class="chip amber">Ş</span></td><td><span class="chip gray">O</span></td><td><span class="chip amber">Ş</span></td><td>—</td><td>—</td><td><span class="chip gray">O</span></td><td>—</td><td>—</td><td>—</td><td>—</td><td><span class="chip gray">O</span></td><td>—</td></tr>
+    <tr><td>Satın alma yeniden değerlendirmesi</td><td><span class="chip lime">Z</span></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><span class="chip lime">Z</span></td><td><span class="chip amber">Ş</span></td><td><span class="chip amber">Ş</span></td><td><span class="chip amber">Ş</span></td><td>—</td></tr>
+    <tr><td>KDG tutar değişimi</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><span class="chip lime">Z</span></td></tr>
+  </tbody>
+</table></div>
+  <p><strong>Z:</strong> zorunlu · <strong>Ş:</strong> sözleşmede fesih veya uzatma hakkı varsa zorunlu · <strong>O:</strong> yalnızca değiştiyse girilir · <strong>—:</strong> girilmez. Kurala uymayan hücre şablonda kırmızı yanar ve yükleme sırasında Hata verir.</p>
+  <div class="note info">
+    <strong>Süreler her zaman ilk başlangıçtan itibaren toplam aydır</strong>
+    <p>Yeni sözleşme süresi, yeni fesih ayı, yeni kullanım süresi ve yeni faydalı ömür değişiklik tarihinden değil, kiralamanın ilk başlangıç tarihinden itibaren toplam ay olarak girilir. Örneğin 60 aylık bir sözleşme 24. ayda 2 yıl uzatılıyorsa yeni sözleşme süresi 84'tür.</p>
+  </div>
+</section>
+<section id="k-d">
+  <h4>D. Ödemeler</h4>
+
+  <details class="fold">
+  <summary>Alanlar (A–J sütunları)</summary>
+<div class="table-wrap"><table class="compact alanlar">
+  <thead><tr><th>Sütun</th><th>Alan</th><th>Nasıl girilir?</th></tr></thead>
+  <tbody>
+    <tr><td><code>A</code></td><td><strong>Sözleşme No.</strong><br><span class="chip lime">Zorunlu</span><br><small>Metin (benzersiz)</small></td><td>Kiralamalar sayfasındaki Sözleşme No. ile aynı olmalıdır. Bir sözleşmenin farklı tutarlı dönemleri ayrı satırlara, alt alta girilir.</td></tr>
+    <tr><td><code>B</code></td><td><strong>Sözleşme Adı</strong><br><span class="chip blue">Otomatik</span><br><small>Formül</small></td><td>Kiralamalar sayfasından otomatik gelir. Bilgi ve kontrol amaçlıdır.</td></tr>
+    <tr><td><code>C</code></td><td><strong>Ödeme Planı Versiyonu</strong><br><span class="chip lime">Zorunlu</span><br><small>Tam sayı (en az 0)</small></td><td>0 = ilk plan. n = Değişiklikler sayfasındaki n. değişiklikten sonra geçerli plan; yalnızca ölçüm tarihinden sonraki ödemeleri içerir. Ödemeyi değiştirmeyen değişiklik için yeni versiyon girilmez.</td></tr>
+    <tr><td><code>D</code></td><td><strong>İlk Ödeme Tarihi</strong><br><span class="chip lime">Zorunlu</span><br><small>Tarih</small></td><td>Bu satırdaki ilk ödemenin sözleşmedeki vade tarihi. Kiralama başlangıcından önce olamaz (önceden ödenmiş kira Kiralamalar sayfasına girilir). İlk tarih ay sonuysa sonraki ödemeler de ay sonudur.</td></tr>
+    <tr><td><code>E</code></td><td><strong>Ödeme Adedi</strong><br><span class="chip lime">Zorunlu</span><br><small>Tam sayı (en az 1, en çok 1200)</small></td><td>Bu satırda aynı tutarla yapılacak ödeme sayısı (1–1200). Tek Seferlik için 1.</td></tr>
+    <tr><td><code>F</code></td><td><strong>Ödeme Sıklığı</strong><br><span class="chip lime">Zorunlu</span><br><small>Liste</small></td><td>Ödemelerin sıklığı. Sonraki ödeme tarihleri ilk ödeme tarihinden itibaren hesaplanır.</td></tr>
+    <tr><td><code>G</code></td><td><strong>Ödeme Tutarı (Sözleşme Para Birimi, KDV Hariç)</strong><br><span class="chip lime">Zorunlu</span><br><small>Sayı (en az 0)</small></td><td>Ödeme başına tutar; sözleşme para biriminde, stopaj dahil brüt kira, KDV hariç. Kiraya verenden ileride alınacak teşvik ilgili ödemeden düşülerek net girilir; tutar negatif olamaz. Kirasız dönem boş bırakılmaz, 0 girilir.</td></tr>
+    <tr><td><code>H</code></td><td><strong>Son Ödeme Tarihi</strong><br><span class="chip blue">Otomatik</span><br><small>Formül</small></td><td>Otomatik: bu satırdaki son ödemenin tarihi. Kontrol amaçlıdır.</td></tr>
+    <tr><td><code>I</code></td><td><strong>Satır Toplamı</strong><br><span class="chip blue">Otomatik</span><br><small>Formül</small></td><td>Otomatik: ödeme adedi × ödeme tutarı. Kontrol amaçlıdır.</td></tr>
+    <tr><td><code>J</code></td><td><strong>İlave Notlar / Referanslar</strong><br><span class="chip gray">Opsiyonel</span><br><small>Metin</small></td><td>Serbest notlar. Hesaplamada kullanılmaz.</td></tr>
+  </tbody>
+</table></div>
+</details>
+  <h5>Ödeme planı versiyonları</h5>
+  <p>Versiyon 0 başlangıçtaki plandır. C sayfasındaki değişiklikler ölçüm tarihine göre sıralanır ve sıra numarası alır (C sayfasındaki <strong>Değişiklik Sırası</strong> sütunu). Versiyon <em>n</em>, <em>n</em>. değişiklikten sonra geçerli olan planı içerir ve yalnızca o değişikliğin ölçüm tarihinden sonraki ödemeleri kapsar. Ödemeyi değiştirmeyen bir değişiklik (ör. yalnızca süre yeniden değerlendirmesinde kullanım kararının değişmesi) için yeni versiyon gerekmeyebilir; bedel değişikliği, endeks güncellemesi, kapsam değişiklikleri ve süre uzatmada yeni plan zorunludur (<code>yeni_plan_versiyon</code>). Süre kısaldığında eski plan yeni bitişten sonraya uzanıyorsa da yeni plan zorunludur (<code>kisalan_sure_plan</code>).</p>
+  <p>Yeni versiyon, değişiklikten sonraki <em>bütün</em> ödemeleri içerir; yalnızca değişen kısım girilmez. Yeni versiyonun ilk ödemesi, eski plana göre değişiklikten sonraki ilk ödemeden daha geç olamaz (<code>plan_versiyon_bosluk</code>). Kirasız dönem varsa 0 tutarla girilir.</p>
+  <p>Kullanılacak bir satın alma opsiyonu varsa, satın alma tarihinden sonra kira ödemesi olamaz (<code>satinalma_sonrasi_odeme</code>). Satın almayla birlikte ödenen ek bir tutar varsa satın alma bedeline eklenir. Ödeme planı kiralama bitişine, kullanılacak satın alma opsiyonu varsa satın alma tarihine kadar uzanmalıdır (<code>plan_kapsam</code>).</p>
+  <p>Aynı dönemi kapsayan iki satır aynı sıklıktaysa çift sayım sayılır (<code>plan_cakisma</code>); aynı sıklıktaki ödeme bileşenleri (ör. kira ve sabit hizmet bedeli) tek satırda toplam tutarla girilir. Sıklıklar farklıysa (ör. aylık kira ve yıllık bedel) iki satır da ölçüme girer ve aynı güne düşen ödemeler toplanır; araç yalnızca uyarır (<code>plan_cakisma_siklik</code>).</p>
+  <div class="example">
+    <header>Örnek <span>Aylık 50.000 · 01.07.2026'da 60.000'e çıkıyor</span></header>
+    <div>
+      <div class="table-wrap"><table class="compact">
+  <thead><tr><th>Sözleşme No.</th><th class="num">Versiyon</th><th>İlk Ödeme Tarihi</th><th class="num">Adet</th><th>Sıklık</th><th class="num">Tutar</th></tr></thead>
+  <tbody>
+    <tr><td>K-001</td><td class="num">0</td><td>01.01.2025</td><td class="num">60</td><td>Aylık</td><td class="num">50.000</td></tr>
+    <tr><td>K-001</td><td class="num">1</td><td>01.07.2026</td><td class="num">42</td><td>Aylık</td><td class="num">60.000</td></tr>
+  </tbody>
+</table></div>
+      <p>C sayfasında 01.07.2026 tarihli bir Bedel Değişikliği girilir; bu, sözleşmenin ilk değişikliği olduğu için versiyonu 1'dir. Versiyon 0 planının 01.07.2026 ve sonrasındaki ödemeleri artık kullanılmaz. O günkü ödeme yeni plandan (60.000) yapılır.</p>
+    </div>
+  </div>
+</section>
+<section id="k-e">
+  <h4>E. Döviz Kurları</h4>
+
+  <ul>
+    <li>Kur girilmeyen günlerde önceki en yakın günün kuru kullanılır. Kur kaynağı kullanıcıya aittir. Standart işlem tarihindeki spot kuru ister <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2021.pdf" target="_blank" rel="noopener" title="TMS 21 – KGK metni">TMS 21.21–22</a>, alış veya satış kurunu belirlemez; şablon Türkiye'deki yaygın uygulamaya göre TCMB döviz alış kurunu öngörür (<a href="#y-secimler">Yöntem seçimleri</a>, V23).</li>
+    <li>Dövizli bir sözleşmenin başlangıç tarihinde veya öncesinde kur bulunmalıdır (<code>kur_var</code>).</li>
+    <li>Kullanılan kur 5 günden eski olmamalıdır. Başlangıç ve değişiklik günlerinde bu Hata'dır, çünkü bu kurlar KHV'de kalıcıdır (<code>kur_kritik_gun</code>); dönem içindeki ödeme günleri ve ay sonlarında Uyarı'dır (<code>kur_odeme_guncel</code>, <code>kur_guncel</code>).</li>
+    <li>Kur 0, negatif veya tam 1 olamaz; boş hücre "kur yok" demektir (<code>kur_bir</code>).</li>
+    <li>Kur TCMB'de yayımlandığı gibi girilir: JPY ve IRR 100 birim, diğer dövizler 1 birim için. Sözleşme tutarları 1 birim üzerinden girildiği için araç JPY ve IRR kurunu 100'e bölerek kullanır. Çıktıdaki <span class="sheet">7. Kurlar</span> sayfası TCMB kurunu, birimini ve 1 birim kuru birlikte gösterir.</li>
+    <li>Tarihler 31.12.2018'den başlar. 01.01.2019 tatil olduğu için o gün başlayan sözleşmeler 31.12.2018 kurunu kullanır.</li>
+  </ul>
+</section>
+<section id="k-dikkat">
+  <h4>Sık yapılan hatalar</h4>
+
+  <ul>
+    <li><strong>KDV'li tutar girmek:</strong> ödemeler KDV hariç girilir.</li>
+    <li><strong>İlk kirayı iki yerde girmek:</strong> başlangıçtan önce ödenen kira yalnızca B sayfasına, başlangıç günü ödenen kira yalnızca D sayfasına girilir.</li>
+    <li><strong>Kirasız dönemi boş bırakmak:</strong> plan boşluksuz olmalıdır; kirasız ay 0 tutarla girilir; 0 tutarlı satırı olan sözleşmeler bilgi olarak listelenir (<code>sifir_tutar</code>).</li>
+    <li><strong>Kesin olmayan uzatmanın ödemelerini girmek:</strong> ödeme planı kiralama bitişini aşmamalıdır. Uzatma sonradan kesinleşirse C sayfasında süre yeniden değerlendirmesiyle ve yeni versiyonla eklenir (<code>bitis_sonrasi_odeme</code>).</li>
+    <li><strong>Süreleri değişiklik tarihinden saymak:</strong> C sayfasındaki bütün süreler ilk başlangıçtan itibaren toplam aydır.</li>
+    <li><strong>Satın alma opsiyonunu yalnızca kesinse işaretlemek:</strong> <strong>Satınalma Opsiyonu Var mı?</strong> sütunu, kullanılması kesin olmasa da opsiyon varsa Evet'tir; bedel ise yalnızca kullanılması kesinse girilir (<code>satinalma_opsiyon_tutarli</code>).</li>
+    <li><strong>Başlangıç gününe değişiklik girmek:</strong> başlangıçtaki koşullar B sayfasına girilir; C sayfasındaki ölçüm tarihi başlangıçtan sonra olmalıdır (<code>olcum_baslangic</code>).</li>
+    <li><strong>Yeni versiyona yalnızca değişen ödemeleri girmek:</strong> yeni versiyon değişiklikten sonraki bütün ödemeleri içerir (<code>plan_versiyon_bosluk</code>).</li>
+    <li><strong>Oranı ondalık yazmak:</strong> yüzde hücrelerine %10 için 10 yazılır.</li>
+    <li><strong>Muaf sözleşmeye değişiklik girmek:</strong> kısa vadeli veya düşük değerli sözleşmeler değişmez; değişiklik yeni kiralama olarak girilir (<code>muaf_degisiklik</code>).</li>
+  </ul>
+</section>
+</section>
+
+<section id="yontem">
+  <h3>Hesaplama Yöntemi</h3>
+
+  <p>Bu bölüm her hesaplama adımını aynı düzenle açıklar: standardın ne istediği, aracın nasıl uyguladığı ve formül. Formüllerde <em>r</em> yıllık iskonto oranı, <em>g</em> gün sayısıdır.</p>
+<section id="y-sure">
+  <h4>Kiralama süresi</h4>
+
+  <div class="std-tool">
+  <div>
+    <h5>Standart</h5>
+    <p>Kiralama süresi; iptal edilemeyen süreye, kullanılması makul ölçüde kesin olan uzatma opsiyonları ile kullanılmaması makul ölçüde kesin olan fesih opsiyonlarının kapsadığı süreler eklenerek bulunur <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.18</a>. Değerlendirmede ekonomik teşvikler dikkate alınır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.19</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">B37</a>. Kiralama süresi, sözleşmenin uygulanabilir olduğu süreyi aşamaz <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">B34</a>.</p>
+  </div>
+  <div>
+    <h5>Araç</h5>
+    <p>Süreyi kullanıcının girdiği kararlardan türetir. Sözleşme süresizse veya kiracının fesih hakkı varsa taban, makul ölçüde kesin kullanım süresidir; değilse sözleşme süresidir.</p><div class="formula"><span class="eq">Kiralama süresi (ay) = taban + kesin uzatma</span></div>
+  </div>
+</div>
+  <p>Değişikliklerde yeni süre, fesih ve uzatma kararları aynı kuralla yeniden türetilir. Fesih kesinken uzatmanın da kesin girilmesi çelişkilidir ve Hata verir (<code>fesih_ve_uzatma</code>).</p>
+  <p>Fesih cezası yalnızca kiralama süresi erken feshi yansıtıyorsa kira ödemesidir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.27(e)</a>. Bu nedenle araç cezayı her ölçümde yeniden değerlendirir: sonraki bir süre yeniden değerlendirmesinde fesih artık kesin değilse ceza kendiliğinden ölçümden çıkar; fesih kesin kalıyorsa yeni bir fesih bedeli girilmedikçe önceki ceza sürer. Fesih kesin değilken fesih bedeli girilirse Hata verilir (<code>fesih_bedeli_kesin</code>).</p>
+  <h5>Uygulanabilir süre ve kiraya verenin fesih hakkı</h5>
+  <p>Fesih hakkı yalnızca kiraya verendeyse iptal edilemeyen süre o hakkın kapsadığı dönemi de içerir; kiralama süresi etkilenmez <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">B35</a>. Kiracı ve kiraya verenin <em>her ikisi de</em> önemsiz olmayan bir ceza ödemeden feshedebiliyorsa sözleşme o noktadan sonra uygulanabilir değildir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">B34</a>. UFRS Yorum Komitesi'nin <a href="https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/2019/ifrs-16-ias-16-lease-term-and-useful-life-of-leasehold-improvements.pdf" target="_blank" rel="noopener">Kasım 2019 kararına</a> göre bu değerlendirmede ceza, yalnızca sözleşmedeki fesih tutarı değildir; söküm edilemeyen tadilatlar, taşınma maliyeti ve iş kesintisi gibi daha geniş ekonomik kayıplar da dikkate alınır.</p>
+  <div class="note warn">
+    <strong>Süresiz ve karşılıklı feshedilebilir sözleşmeler</strong>
+    <p>Bu tür sözleşmelerde uygulanabilir süre, önemli bir ekonomik ceza yoksa ihbar süresiyle sınırlı kalabilir; bu durumda kiralama süresi kısa olur ve sözleşme kısa vadeli muafiyete girebilir. Daha uzun bir kullanım süresi ancak tadilat yatırımı gibi bir ekonomik ceza belgelenebiliyorsa savunulabilir. Yönetimin niyeti veya iş planı tek başına uygulanabilir süreyi uzatmaz. Şablonda kiraya verenin fesih hakkı için ayrı alan yoktur; bu değerlendirme kullanım süresine yansıtılır ve dayanağı <strong>Süre Değerlendirmesine Esas Yargı/Karar Referansı</strong> sütununda belgelenir.</p>
+  </div>
+</section>
+<section id="y-tarih">
+  <h4>Tarihler ve gün sayımı</h4>
+
+  <div class="std-tool">
+  <div>
+    <h5>Standart</h5>
+    <p>Yükümlülük, ödenmemiş kira ödemelerinin bugünkü değeridir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.26</a>; faiz, kalan bakiyeye sabit dönemsel oran uygulanarak hesaplanır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.36–16.37</a>. Standart bir gün sayımı yöntemi belirlemez.</p>
+  </div>
+  <div>
+    <h5>Araç</h5>
+    <p>Oran yıllık efektif kabul edilir; iskonto ve faiz gerçek gün sayısıyla, 365 bazında bileşik hesaplanır (Fiili/365).</p>
+  </div>
+</div>
+  <div class="formula"><span class="eq">İskonto faktörü = (1 + r) <sup>−g / 365</sup></span><span class="eq">Faiz = açılış × ((1 + r) <sup>g / 365</sup> − 1)</span></div>
+  <ul>
+    <li><strong>Kiralama bitişi</strong> = başlangıç + kiralama süresi (ay) − 1 gün. Ay sonu kuralı uygulanır: 31.01 + 1 ay = 28.02 (artık yılda 29.02).</li>
+    <li><strong>Ödeme tarihleri</strong> ilk ödeme tarihinden sıklık kadar ay eklenerek bulunur. İlk ödeme ay sonundaysa sonrakiler de ay sonudur (31.01 → 28.02 → 31.03); değilse ayın aynı günü korunur, o gün yoksa ayın son günü alınır (30.01 → 28.02 → 30.03).</li>
+    <li><strong>Bitişten sonraki ilk gün</strong> yapılan ödeme, son dönemin vade sonu kirası sayılır ve ölçüme girer. Daha sonraki ödemeler alınmaz ve uyarılır.</li>
+    <li><strong>Gün sonu bakiyesi:</strong> ay sonu satırındaki bakiye o günün sonundaki değerdir; o gün de faiz ve amortisman işler. Dönem sonu bakiyesi, dönemin son gününün gün sonu değeridir.</li>
+  </ul>
+  <p>Bu yöntem düzensiz ödeme tarihlerinde ve dönem ortasındaki değişikliklerde tutarlıdır: aynı oranla iskonto edilen bir yükümlülük, aynı oranla faiz işletildiğinde her an kalan ödemelerin bugünkü değerine eşit kalır. Standarttaki örnekler yıllık dönemle hesaplandığından küçük farklar beklenir (<a href="#dogrulama-yayimlanmis">Yayımlanmış örneklerle karşılaştırma</a>).</p>
+</section>
+<section id="y-ilk">
+  <h4>İlk ölçüm</h4>
+
+  <h5>Kira yükümlülüğü</h5>
+  <div class="std-tool">
+  <div>
+    <h5>Standart</h5>
+    <p>Ölçüme sabit ödemeler (teşvikler düşülerek), endeks veya orana bağlı değişken ödemeler (başlangıçtaki endeksle), KDG kapsamında ödenmesi beklenen tutarlar, kullanılması makul ölçüde kesin satın alma opsiyonu bedeli ve kiralama süresi feshi yansıtıyorsa fesih cezası girer <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.27</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.28</a>.</p>
+  </div>
+  <div>
+    <h5>Araç</h5>
+    <p>Ödeme planını açar; başlangıçtan sonra ve bitişten sonraki ilk güne kadar olan plan ödemelerini, satın alma bedelini, KDG'yi ve fesih cezasını tek tek iskonto eder.</p>
+  </div>
+</div>
+  <div class="formula"><span class="eq">Yükümlülük<sub>0</sub> = Σ ödeme × (1 + r) <sup>−(ödeme tarihi − başlangıç) / 365</sup></span></div>
+  <p>Başlangıç günü yapılan ödeme yükümlülüğe girmez; ödenmiş olduğu için KHV'ye eklenir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.24(b)</a>. Satın alma bedeli girilen tarihte, KDG ve fesih cezası bitişten sonraki ilk gün ödenecek kabul edilir. Endekse veya orana bağlı olmayan değişken kiralar (ör. ciroya dayalı kira) ölçüme girmez (<a href="#kapsam-disi">Kapsam dışı olanlar</a>). Kiraya verenden ileride alınacak teşvik ayrı bir alana girilmez; ilgili ödemeden düşülerek D sayfasına net tutarla girilir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.27(a)</a>. Ödeme tutarı negatif olamaz.</p>
+  <h5>Kullanım hakkı varlığı</h5>
+  <div class="formula"><span class="label">16.23–16.25</span><span class="eq">KHV<sub>0</sub> = Yükümlülük<sub>0</sub> + başlangıç günü ödemesi + önceden ödenen kira</span><span class="eq">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ doğrudan maliyet − teşvik + restorasyon BD</span><span class="eq">Restorasyon BD = tutar × (1 + r<sub>rest.</sub>) <sup>−(restorasyon tarihi − başlangıç) / 365</sup></span></div>
+  <p>Dövizli sözleşmede KHV, sözleşme para birimindeki bu toplamın başlangıç kuruyla çevrilmesiyle bulunur ve sonradan yeniden çevrilmez.</p>
+</section>
+<section id="y-sonraki">
+  <h4>Sonraki ölçüm: faiz ve amortisman</h4>
+
+  <p>Her sözleşme başlangıcından kiralama sonuna kadar bir olay listesiyle yürütülür. Olaylar ay sonları, ödeme günleri ve değişiklik günleridir. İki olay arasında faiz ve amortisman işletilir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.36</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.31</a>:</p>
+  <div class="formula"><span class="eq">Faiz = açılış × ((1 + r) <sup>gün / 365</sup> − 1)</span><span class="eq">Amortisman = KHV açılış × gün ÷ amortisman bitişine kalan gün</span></div>
+  <div class="std-tool">
+  <div>
+    <h5>Standart</h5>
+    <p>Mülkiyet devri veya kullanılması makul ölçüde kesin satın alma opsiyonu varsa KHV, faydalı ömür boyunca; yoksa faydalı ömür ile kiralama süresinden hangisi önce biterse o tarihe kadar amortismana tabi tutulur <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.32</a>.</p>
+  </div>
+  <div>
+    <h5>Araç</h5>
+    <p>Amortisman bitişini bu kurala göre belirler ve doğrusal, gün bazlı uygular. Mülkiyeti geçen arsada amortisman ayrılmaz <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2016.pdf" target="_blank" rel="noopener" title="TMS 16 – KGK metni">TMS 16.58</a>. Her yeniden ölçümden sonra yeni KHV kalan güne yayılır.</p>
+  </div>
+</div>
+  <p><strong>Birikmiş amortisman:</strong> KHV maliyet ve birikmiş amortisman olarak ayrı izlenir. Kapsam azalışında ve süre kısaltmada ikisi de aynı oranda düşer; tamamen fesihte ve kiralama bittiğinde birikmiş amortisman maliyetle karşılıklı kapatılır.</p>
+  <p><strong>Mülkiyet devri:</strong> satın alma opsiyonu kullanıldığı gün, süre sonunda mülkiyet devri ise kiralamanın son gününün sonunda gerçekleşir; bu andan sonra varlık kullanım hakkı değil, sahip olunan bir varlıktır. Son günü dönem sonuna denk gelen bir kiralamada varlık dönem sonu bilançosunda KHV olarak değil, maddi duran varlık olarak yer alır. KHV devir anında maddi duran varlıklara brüt olarak aktarılır: maliyet Maddi Duran Varlıklar'a, birikmiş amortisman Birikmiş Amortisman – MDV'ye. Bu tarihten sonraki amortisman ve diğer işlemler <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2016.pdf" target="_blank" rel="noopener" title="TMS 16 – KGK metni">TMS 16</a> kapsamındadır; araç varlığı izlemez. Devirden sonraki tarihte değişiklik girilemez (<code>devir_sonrasi_degisiklik</code>); dönem içinde devredilen sözleşmeler bilgi olarak listelenir (<code>mdv_transfer_bilgi</code>).</p>
+  <p>KHV için maliyet modeli ve doğrusal amortisman uygulanır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.29–16.31</a>. Değer düşüklüğü ve yeniden değerleme modeli araçta yoktur (<a href="#kapsam-disi">Kapsam dışı olanlar</a>).</p>
+</section>
+<section id="y-yo">
+  <h4>Yeniden ölçümler</h4>
+
+  <p>Yeniden ölçüm, sözleşme şartları değişmeden yükümlülüğün güncellenmesidir. Kalan ödemeler yeniden iskonto edilir; fark KHV'ye eklenir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.39</a>.</p>
+  <div class="table-wrap"><table class="compact">
+  <thead><tr><th>Olay</th><th>İskonto oranı</th><th>Dayanak</th><th>Araçtaki işlem</th></tr></thead>
+  <tbody>
+    <tr><td>Kira süresinin yeniden değerlendirilmesi</td><td><span class="chip amber">Revize</span></td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.20–16.21</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.40(a)</a></td><td>Yeni süreyle kalan ödemeler revize oranla iskonto edilir; fesih kararı varsa ceza ödemelere eklenir.</td></tr>
+    <tr><td>Satın alma opsiyonunun yeniden değerlendirilmesi</td><td><span class="chip amber">Revize</span></td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.40(b)</a></td><td>Bedel eklenir veya çıkarılır; amortisman süresi faydalı ömre geçer veya kiralama süresine döner.</td></tr>
+    <tr><td>Endeks veya orana bağlı kira güncellemesi</td><td><span class="chip gray">Değişmez</span></td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.42(b)</a></td><td>Yeni ödeme planıyla mevcut oranla yeniden ölçüm.</td></tr>
+    <tr><td>Kalıntı değer garantisi tutar değişimi</td><td><span class="chip gray">Değişmez</span></td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.42(a)</a></td><td>Beklenen tutar güncellenir, mevcut oranla yeniden ölçüm.</td></tr>
+  </tbody>
+</table></div>
+  <div class="note info">
+    <strong>Süre kısalması her zaman kâr veya zarar doğurmaz</strong>
+    <p>Kiracının kararının değişmesi (ör. fesih hakkını kullanmaya karar vermesi) bir yeniden değerlendirmedir: farkın tamamı KHV'ye gider, kâr veya zarar doğmaz <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.40(a)</a>. Tarafların sözleşmeyi değiştirerek süreyi kısaltması ise bir kiralama değişikliğidir ve kısmi kayıt dışı bırakma yoluyla kâr veya zarar doğurur <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.46(a)</a>.</p>
+  </div>
+</section>
+<section id="y-degisiklik">
+  <h4>Sözleşme değişiklikleri</h4>
+
+  <div class="std-tool">
+  <div>
+    <h5>Standart</h5>
+    <p>Değişiklik yeni bir dayanak varlık ekliyor ve bedel tek başına fiyatla orantılı artıyorsa ayrı kiralamadır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.44</a>. Değilse değişiklik tarihinde kalan ödemeler revize oranla yeniden ölçülür <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.45</a>. Kapsamı daraltan değişikliklerde önce kısmi kayıt dışı bırakma yapılır ve fark kâr veya zarara yazılır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.46(a)</a>; diğerlerinde fark KHV'ye eklenir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.46(b)</a>.</p>
+  </div>
+  <div>
+    <h5>Araç</h5>
+    <p>Ayrı kiralama değerlendirmesi kullanıcıya aittir (<a href="#kapsam-yargi">Kullanıcı yargısı</a>): ayrı kiralama yeni sözleşme olarak girilir. Diğer değişiklikler iki adımda hesaplanır ve her adım çıktıda ayrı sütundadır.</p>
+  </div>
+</div>
+  <div class="table-wrap"><table class="compact">
+  <thead><tr><th>Değişiklik</th><th>Oran</th><th>Adım 1: kayıt dışı bırakma</th><th>Adım 2: yeniden ölçüm</th><th>Dayanak</th></tr></thead>
+  <tbody>
+    <tr><td>Yalnızca bedel değişikliği</td><td>Revize</td><td>—</td><td>Fark KHV'ye</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.46(b)</a> Örnek 19</td></tr>
+    <tr><td>Süre uzatma</td><td>Revize</td><td>—</td><td>Fark KHV'ye</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.46(b)</a> Örnek 16</td></tr>
+    <tr><td>Kapsam artışı (ayrı kiralama değil)</td><td>Revize</td><td>—</td><td>Fark KHV'ye</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.46(b)</a></td></tr>
+    <tr><td>Kapsam azalışı / kısmi fesih</td><td>Revize</td><td>KHV ve yükümlülük azalış oranında azalır; fark kâr/zarar</td><td>Kalan yükümlülük revize oranla; fark KHV'ye</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.46(a)</a> Örnek 17</td></tr>
+    <tr><td>Süre kısaltma</td><td>Revize</td><td>KHV vazgeçilen gün oranında; yükümlülük kısalan süredeki eski ödemelerin eski oranla BD'sine iner; fark kâr/zarar</td><td>Revize oranla; fark KHV'ye</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.46(a)</a> Örnek 18 (ek alanla birlikte)</td></tr>
+    <tr><td>Tamamen fesih</td><td>—</td><td>KHV (maliyet ve birikmiş amortisman) ve yükümlülük kapatılır; fesih bedeliyle birlikte fark kâr/zarar</td><td>—</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.46(a)</a></td></tr>
+  </tbody>
+</table></div>
+  <p>Kapsam azalışında ve süre kısaltmada KHV'nin birikmiş amortismanı da net KHV ile aynı oranda düşer.</p>
+  <p>Alanın artıp sürenin kısaldığı bir değişiklik Süre Kısaltma olarak girilir ve ek alanın kirası yeni ödeme planına dahil edilir (Örnek 18): kısalan süre adım 1'de kayıt dışı bırakılır, ek alan ve yeni bedel adım 2'de yeniden ölçüme girer. Alanın azalıp sürenin kısaldığı değişiklik desteklenmez (<a href="#kapsam-disi">Kapsam dışı olanlar</a>).</p>
+  <h5>Aynı gün sırası</h5>
+  <p>Ödemeler ve değişiklikler günün başında, ay sonu değerlemesi günün sonunda işlenir. Bir gün içindeki sıra: eski plana ait ödeme → değişiklik → yeni plana ait ödeme → (ay sonuysa) ay sonu. Ay sonu satırı o günün faizini ve amortismanını da içerir. Yeni planda değişiklik günü bir ödeme varsa o gün eski plandan ödeme yapılmaz.</p>
+  <div class="example">
+    <header>Çalışılmış örnek <span>Kapsam azalışı · Örnek 17 yapısında</span></header>
+    <div>
+      <p>10 yıllık kiralama 01.01.2021'de başlar. Her yılın kirası 50.000 TL'dir ve yıl sonunu izleyen gün (01.01) ödenir; oran %6. Altıncı yılın başında (01.01.2026), o günkü ödeme yapıldıktan sonra alan yarıya iner; kalan beş yılın kirası 30.000 TL, yeni oran %5'tir. Tutarlar aracın çıktısından alınmıştır.</p>
+      <div class="table-wrap"><table class="compact">
+  <thead><tr><th>Adım</th><th>Hesap</th><th class="num">Tutar (TL)</th></tr></thead>
+  <tbody>
+    <tr><td>Öncesi yükümlülük</td><td>Kalan 5 × 50.000'in %6 ile BD'si</td><td class="num">210.599,20</td></tr>
+    <tr><td>Öncesi KHV</td><td>367.952,76 × kalan 5 yıl / 10 yıl</td><td class="num">183.976,38</td></tr>
+    <tr><td>Adım 1: yükümlülük azalışı</td><td>210.599,20 × %50</td><td class="num">105.299,60</td></tr>
+    <tr><td>Adım 1: KHV azalışı</td><td>183.976,38 × %50</td><td class="num">91.988,19</td></tr>
+    <tr><td>Adım 1: kâr</td><td>105.299,60 − 91.988,19</td><td class="num"><b>13.311,41</b></td></tr>
+    <tr><td>Adım 2: yeni ödemelerin BD'si</td><td>5 × 30.000'in %5 ile BD'si</td><td class="num">129.874,40</td></tr>
+    <tr><td>Adım 2: yeniden ölçüm</td><td>129.874,40 − (210.599,20 − 105.299,60)</td><td class="num">24.574,79</td></tr>
+    <tr><td>Sonrası KHV</td><td>183.976,38 − 91.988,19 + 24.574,79</td><td class="num">116.562,98</td></tr>
+  </tbody>
+</table></div>
+    </div>
+  </div>
+</section>
+<section id="y-sifir">
+  <h4>Sıfır sınırı</h4>
+
+  <p>Bir yeniden ölçüm KHV'yi sıfırın altına düşürecekse KHV sıfıra indirilir, kalan tutar kâr veya zarara yazılır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.39</a>. Çıktıda <strong>16.39 Aşımı</strong> sütununda ayrıca gösterilir.</p>
+</section>
+<section id="y-muaf">
+  <h4>Muafiyetler</h4>
+
+  <ul>
+    <li><strong>Kısa vadeli:</strong> kiralama süresi 12 ay veya daha kısa ve satın alma opsiyonu yok (Ek A tanımı). Kullanılması kesin olmasa da opsiyon varsa sözleşme muaf olmaz; bu, B sayfasındaki <strong>Satınalma Opsiyonu Var mı?</strong> sütunundan okunur (<code>satinalma_kisa_vade</code>). Sözleşme süresine değil, kiralama süresine bakılır: 36 aylık bir sözleşme 10. ayda kesin feshedilecekse kısa vadelidir. Standart tercihi varlık sınıfı bazında yaptırır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.8</a>; araçta tek tercih bütün sınıflara uygulanır (<a href="#kapsam-dahil">Kapsamdakiler</a>).</li>
+    <li><strong>Düşük değerli:</strong> varlığın yeni hâldeki değeri eşiğin altında; tercih her kiralama için ayrıdır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.8</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">B3–B8</a>.</li>
+  </ul>
+  <div class="formula"><span class="label">16.6</span><span class="eq">Muaf kira gideri = (kiralama süresindeki ödemeler + önceden ödenen kira + fesih cezası − alınan teşvik) ÷ toplam gün × dönemdeki gün</span></div>
+  <p>Fesih cezası ve alınan teşvik Ek A'daki kira ödemesi tanımına girdiği için gidere dahil edilir; doğrudan maliyet ve restorasyon kira ödemesi değildir. Çıktıda iki kalem ayrı sütunlarda gösterilir.</p>
+  <p>Kısa vadeli bir kiralamada değişiklik olursa veya kiralama süresi değişirse kiralama yeni bir kiralama olarak değerlendirilir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.7</a>. Düşük değerli kiralamalar için standartta böyle bir hüküm yoktur; araç yine de hiçbir muaf sözleşmeye değişiklik girilmesine izin vermez ve değişiklik yeni kiralama olarak girilir (<a href="#y-secimler">Yöntem seçimleri</a>, V22). Dövizli muaf sözleşmelerde gider, her ayın payı o ayın sonundaki kurla çevrilerek bulunur.</p>
+  <p>Muaf sözleşmeler muhasebe kayıtlarına ve hareket tablolarına girmez; yalnızca dönem gideri raporlanır. İşletme özetinde kısa vadeli <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.53(c)</a> ve düşük değerli <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.53(d)</a> kira giderleri ayrı satırlarda, toplamları muaf kira gideri olarak gösterilir.</p>
+</section>
+<section id="y-doviz">
+  <h4>Döviz</h4>
+
+  <ul>
+    <li><strong>Kira yükümlülüğü parasal kalemdir:</strong> her ay sonunda ve dönem sonunda o günün kuruyla çevrilir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2021.pdf" target="_blank" rel="noopener" title="TMS 21 – KGK metni">TMS 21.23(a)</a>; kur farkı kâr veya zarara yazılır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2021.pdf" target="_blank" rel="noopener" title="TMS 21 – KGK metni">TMS 21.28</a>.</li>
+    <li><strong>KHV parasal olmayan kalemdir:</strong> ilk kayıt başlangıç kuruyla, yeniden ölçüm farkları ölçüm tarihi kuruyla izlenir; sonradan yeniden çevrilmez <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2021.pdf" target="_blank" rel="noopener" title="TMS 21 – KGK metni">TMS 21.23(b)</a>.</li>
+  </ul>
+  <div class="formula"><span class="eq">Kur farkı (FPB) = kapanış (FPB) − [önceki kapanış (FPB) + (ilk kayıt + faiz − ödeme + yeniden ölçüm − azalış) × satır kuru]</span></div>
+  <p>Bu ayrım nedeniyle dövizli bir sözleşmede kapsam azalışı veya fesih büyük bir kâr veya zarar doğurabilir: KHV'nin azalan kısmı eski kurla, yükümlülüğün azalan kısmı güncel kurla ölçülmüştür.</p>
+</section>
+<section id="y-restorasyon">
+  <h4>Restorasyon karşılığı</h4>
+
+  <p>Restorasyon veya söküm maliyeti ayrı bir iskonto oranıyla bugünkü değere indirilir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2037.pdf" target="_blank" rel="noopener" title="TMS 37 – KGK metni">TMS 37.45–47</a>, KHV'ye eklenir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.24(d)</a> ve karşılık olarak kaydedilir. İskontonun çözülmesi kira faizinden ayrı finansman gideri olarak gösterilir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2037.pdf" target="_blank" rel="noopener" title="TMS 37 – KGK metni">TMS 37.60</a>. Karşılık parasal kalemdir: iskontonun çözülmesi kira yükümlülüğü gibi ay ay işlenir ve o ayın kuruyla çevrilir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2021.pdf" target="_blank" rel="noopener" title="TMS 21 – KGK metni">TMS 21.21–22</a>; dönem sonu bakiyesi kapanış kuruyla değerlenir, fark kur farkıdır. Karşılık sözleşme feshedilse de izlenmeye devam eder. Restorasyon tarihinden sonra iskonto çözülmez, bakiye sabit kalır ve dövizliyse kur farkı almaya devam eder. Restorasyon tarihi geçtiği hâlde karşılık bilançoda duruyorsa tahmin gözden geçirilmelidir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2037.pdf" target="_blank" rel="noopener" title="TMS 37 – KGK metni">TMS 37.59</a>. Restorasyon yapıldıysa karşılık kapatılır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2037.pdf" target="_blank" rel="noopener" title="TMS 37 – KGK metni">TMS 37.61</a>; ertelendiyse karşılık yeni tarihe göre yeniden ölçülür <span class="ref">TFRYK 1</span>. Bu işlemler araç dışında yapılır (<a href="#kapsam-disi">Kapsam dışı olanlar</a>).</p>
+</section>
+<section id="y-vade">
+  <h4>Kısa ve uzun vade, vade analizi</h4>
+
+  <div class="formula"><span class="label">TMS 1.69 · TFRS 18.101</span><span class="eq">Kısa vadeli kısım = Σ (dönem sonundan sonraki 12 ay içindeki ödeme) × (1 + r)<sup>−g/365</sup> × dönem sonu kuru</span></div>
+  <p>12 ay içinde vadesi gelen yükümlülük kısa vadelidir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%201.pdf" target="_blank" rel="noopener" title="TMS 1 – KGK metni">TMS 1.69</a>. 1 Ocak 2027 ve sonrasında başlayan raporlama dönemlerinde TMS 1'in yerini TFRS 18 alır; aynı ölçüt orada yer alır <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Kirmizi_Kitap/TFRS/TFRS%2018%20.pdf" target="_blank" rel="noopener" title="TFRS 18 – KGK metni">TFRS 18.101</a>. Araç bu ödemeleri dönem sonuna güncel oranla iskonto eder; <em>g</em> dönem sonundan ödeme gününe kadar geçen gündür. Kalan kısım uzun vadelidir. Sonuç sıfırdan küçük, toplam yükümlülükten büyük olamaz.</p>
+  <p>Vade analizinde dönem sonundan sonraki iskontosuz ödemeler üç dilimde gösterilir: 1 yıla kadar, 1–5 yıl, 5 yıldan fazla <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.58</a>. Dilimlerin uygunluğu işletmenin yargısıdır. Diğer dipnot kalemlerinin araçta karşılanma durumu <a href="#kapsam-dahil">Kapsamdakiler</a> tablosundadır.</p>
+  <div class="note info">
+    <strong>Neden bu yöntem?</strong>
+    <p>Standart, kira yükümlülüğünün kısa ve uzun vadeye nasıl bölüneceğini ayrıca belirlemez. Uygulamada bir diğer yöntem, yükümlülüğün önümüzdeki 12 ayda ne kadar azalacağına bakmaktır (dönem sonu yükümlülüğü − 12 ay sonraki yükümlülük). Bu yöntem, 12 ayın faizi ödemelerden büyük olduğunda (kirasız dönem, yüksek oran, sonda büyük satın alma bedeli) negatif kısa vadeli kısım verir. Bugünkü değer yöntemi her durumda 0 ile toplam yükümlülük arasında kalır ve vade analiziyle tutarlıdır.</p>
+  </div>
+</section>
+<section id="y-vergi">
+  <h4>Ertelenmiş vergi</h4>
+
+  <div class="formula"><span class="eq">Ertelenmiş vergi = (kira yükümlülüğü + restorasyon karşılığı − KHV) × vergi oranı</span></div>
+  <p>Kira ödemelerinin vergi açısından ödendikçe gider yazıldığı, yani KHV ve yükümlülüğün vergi değerinin sıfır olduğu varsayılır. Kiralama gibi tek bir işlemden eşit tutarda vergilendirilebilir ve indirilebilir geçici fark doğduğunda ilk kayıt muafiyeti uygulanmaz <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2012.pdf" target="_blank" rel="noopener" title="TMS 12 – KGK metni">TMS 12.22A</a>; bu nedenle ertelenmiş vergi hem varlık hem yükümlülük tarafında doğar. Araç net tutarı verir; dipnotta brüt gösterim <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2012.pdf" target="_blank" rel="noopener" title="TMS 12 – KGK metni">TMS 12.81(g)</a> kullanıcı tarafından yapılır (<a href="#kapsam-dahil">Kapsamdakiler</a>).</p>
+  <p>Mülkiyeti devralınıp maddi duran varlıklara aktarılan bir varlık, devir anından sonra KHV'de yer almadığı için ertelenmiş vergi hesabından da çıkar. Bu nedenle devrin olduğu dönemde raporun net ertelenmiş vergisi değişir; devredilen varlığın geçici farkı maddi duran varlıklar tarafında izlenir (<code>mdv_transfer_bilgi</code>).</p>
+</section>
+<section id="y-kayit">
+  <h4>Muhasebe kayıtları</h4>
+
+  <p>Dönem içindeki her olay için çift taraflı kayıt üretilir. Tutarlar Hareketler hücrelerine bağlı formüllerdir; her kayıtta bir kalem diğerlerinden formülle türetildiği için kayıt her zaman dengelidir. Hesap adları geneldir; işletmenin hesap planına eşleştirilmesi kullanıcıya aittir.</p>
+  <div class="table-wrap"><table class="compact">
+  <thead><tr><th>Olay</th><th>Borç</th><th>Alacak</th></tr></thead>
+  <tbody>
+    <tr><td>İlk kayıt</td><td>Kullanım Hakkı Varlıkları; Alınan Kiralama Teşvikleri (teşvik varsa; tahsilatta bu hesaba alınan tutar kapatılır)</td><td>Kiralama Yükümlülükleri; Bankalar (başlangıç günü ödemesi, doğrudan maliyet); Peşin Ödenmiş Kiralar; Restorasyon Karşılığı</td></tr>
+    <tr><td>Faiz tahakkuku</td><td>Kiralama Faiz Giderleri</td><td>Kiralama Yükümlülükleri</td></tr>
+    <tr><td>Amortisman</td><td>Amortisman Giderleri – KHV</td><td>Birikmiş Amortisman – KHV</td></tr>
+    <tr><td>Restorasyon iskontosunun çözülmesi</td><td>Finansman Giderleri – Restorasyon Karşılığı</td><td>Restorasyon Karşılığı</td></tr>
+    <tr><td>Kira ödemesi</td><td>Kiralama Yükümlülükleri</td><td>Bankalar</td></tr>
+    <tr><td>Yeniden ölçüm</td><td>KHV / Kiralama Yükümlülükleri</td><td>Kiralama Yükümlülükleri / KHV (16.39 aşımı: Kiralama Değişikliği Kârları)</td></tr>
+    <tr><td>Kısmi kayıt dışı bırakma, fesih</td><td>Kiralama Yükümlülükleri; Birikmiş Amortisman – KHV (kapanan kısım)</td><td>KHV (net tutar + kapanan birikmiş amortisman); Bankalar (fesih bedeli); fark Kiralama Değişikliği Kârı / Zararı</td></tr>
+    <tr><td>Kiralamanın bitişi</td><td>Birikmiş Amortisman – KHV</td><td>Kullanım Hakkı Varlıkları</td></tr>
+    <tr><td>Mülkiyet devri (MDV'ye transfer)</td><td>Maddi Duran Varlıklar (maliyet); Birikmiş Amortisman – KHV</td><td>Kullanım Hakkı Varlıkları (maliyet); Birikmiş Amortisman – MDV</td></tr>
+    <tr><td>Kur farkı (yükümlülük, restorasyon karşılığı)</td><td>Kambiyo Zararları (zarar) / Kiralama Yükümlülükleri veya Restorasyon Karşılığı (kazanç)</td><td>Kiralama Yükümlülükleri veya Restorasyon Karşılığı (zarar) / Kambiyo Kârları (kazanç)</td></tr>
+  </tbody>
+</table></div>
+  <p>Muaf sözleşmeler için kayıt üretilmez.</p>
+</section>
+<section id="y-gecis">
+  <h4>Geçiş ve hassasiyet</h4>
+
+  <p><strong>Geçiş:</strong> TFRS 16'ya geçişten önce başlamış sözleşmelerde başlangıç olarak geçiş tarihi, ödeme olarak kalan ödemeler, oran olarak geçiş tarihindeki alternatif borçlanma faiz oranı girilir. Bu, KHV'nin yükümlülüğe eşit alındığı kümülatif etki seçeneğine <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">C8(b)(ii)</a> karşılık gelir; peşin veya tahakkuk etmiş kiralar ayrıca düzeltilmelidir. Tam geriye dönük yöntem <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">C5(a)</a> desteklenmez (<a href="#kapsam-dahil">Kapsamdakiler</a>).</p>
+  <p><strong>Hassasiyet:</strong> hesaplar tam hassasiyetle yapılır; yalnızca gösterim iki ondalıktır. Son ödemede yükümlülük tam sıfırlanır. Muhasebe kayıtları iki haneye yuvarlanır ve her kayıt dengelenir.</p>
+</section>
+<section id="y-secimler">
+  <h4>Yöntem seçimleri</h4>
+
+  <p>Standardın açıkça belirlemediği veya birden fazla makul uygulamaya izin verdiği noktalarda aracın yaptığı seçimler:</p>
+  <div class="table-wrap"><table class="compact">
+  <thead><tr><th>#</th><th>Konu</th><th>Aracın seçimi</th><th>Dayanak</th><th>Alternatif / etki</th></tr></thead>
+  <tbody>
+    <tr><td>V1</td><td>Gün sayımı</td><td>Yıllık efektif oran, Fiili/365 bileşik</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.26</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.36–16.37</a></td><td>Aylık veya yıllık dönemli hesaplarla küçük farklar</td></tr>
+    <tr><td>V2</td><td>Bitiş tarihi</td><td>Başlangıç + n ay − 1 gün; ay sonu kuralı</td><td>Takvim esaslı süre</td><td>—</td></tr>
+    <tr><td>V3</td><td>Ödeme tarihleri</td><td>İlk ödemeden sayılır; ay sonu korunur</td><td>Excel EDATE/EOMONTH ile aynı</td><td>—</td></tr>
+    <tr><td>V4</td><td>Ödeme planı</td><td>Kullanıcıdan alınır; araç kira tahmin etmez</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.27(b)</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.28</a></td><td>—</td></tr>
+    <tr><td>V5</td><td>Bitiş + 1 gün ödemesi</td><td>Son dönemin vade sonu kirası sayılır</td><td>Vade sonu ödemeli planlar</td><td>Süre kısalırken yeni plan zorunlu</td></tr>
+    <tr><td>V6</td><td>Aynı gün sırası</td><td>Gün başında eski ödeme → değişiklik → yeni ödeme; gün sonunda ay sonu</td><td>Ödemenin ait olduğu plan</td><td>—</td></tr>
+    <tr><td>V7</td><td>Oranın değişmediği durumlar</td><td>Endeks, KDG; tamamen feshte yeniden ölçüm yok</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.42–16.43</a></td><td>—</td></tr>
+    <tr><td>V8</td><td>Kapsam azalışı</td><td>Azalış oranında kısmi kayıt dışı bırakma</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.46(a)</a> Örnek 17</td><td>Oran kullanıcı girdisi</td></tr>
+    <tr><td>V9</td><td>Süre kısaltma</td><td>Yükümlülük kısalan süredeki eski ödemelerin eski oranla BD'sine iner</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.46(a)</a> Örnek 18 (ek alanla birlikte)</td><td>Orantılı yöntem farklı kâr/zarar verir</td></tr>
+    <tr><td>V10</td><td>Sıfır sınırı</td><td>Fazlası kâr/zarara</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.39</a></td><td>—</td></tr>
+    <tr><td>V11</td><td>Amortisman</td><td>Doğrusal, gün bazlı; kalan güne yayılır</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.31–16.32</a></td><td>Ay bazlı yöntemle küçük farklar</td></tr>
+    <tr><td>V12</td><td>Arsa</td><td>Mülkiyet geçiyorsa amortisman yok</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2016.pdf" target="_blank" rel="noopener" title="TMS 16 – KGK metni">TMS 16.58</a></td><td>—</td></tr>
+    <tr><td>V13</td><td>Kısa vadeli muafiyet</td><td>Tek tercih, bütün sınıflar</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.5</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.8</a></td><td>Sınıf bazlı tercih yok</td></tr>
+    <tr><td>V14</td><td>Döviz</td><td>Yükümlülük kapanış kuru; KHV tarihi kur</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2021.pdf" target="_blank" rel="noopener" title="TMS 21 – KGK metni">TMS 21.23</a></td><td>Kur kullanıcı girdisi</td></tr>
+    <tr><td>V15</td><td>Restorasyon</td><td>Ayrı oranla BD; faizi ayrı, ay ay o ayın kuruyla; feshte izlenmeye devam</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.24(d)</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2037.pdf" target="_blank" rel="noopener" title="TMS 37 – KGK metni">TMS 37</a></td><td>TFRYK 1 yok</td></tr>
+    <tr><td>V16</td><td>Dönem sonrası değişiklik</td><td>Hesaba alınmaz, bilgi verilir</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2010.pdf" target="_blank" rel="noopener" title="TMS 10 – KGK metni">TMS 10</a></td><td>Düzeltme gerektiren olay kullanıcıya ait</td></tr>
+    <tr><td>V17</td><td>Kısa / uzun vade</td><td>12 ay içindeki ödemelerin dönem sonuna bugünkü değeri</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%201.pdf" target="_blank" rel="noopener" title="TMS 1 – KGK metni">TMS 1.69</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Kirmizi_Kitap/TFRS/TFRS%2018%20.pdf" target="_blank" rel="noopener" title="TFRS 18 – KGK metni">TFRS 18.101</a></td><td>Dönem sonu − 12 ay sonraki bakiye; faiz ödemeyi aşarsa negatif çıkar</td></tr>
+    <tr><td>V18</td><td>Ertelenmiş vergi</td><td>Net; vergi değeri sıfır varsayımı</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2012.pdf" target="_blank" rel="noopener" title="TMS 12 – KGK metni">TMS 12.22A</a></td><td>Brüt gösterim kullanıcıda</td></tr>
+    <tr><td>V19</td><td>Yuvarlama</td><td>Tam hassasiyet; gösterim 2 hane</td><td>—</td><td>—</td></tr>
+    <tr><td>V20</td><td>Geçiş</td><td>Geçiş tarihi başlangıç; KHV = yükümlülük</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">C8(b)(ii)</a></td><td>Tam geriye dönük yok</td></tr>
+    <tr><td>V21</td><td>Mülkiyet devri</td><td>Devir tarihinde MDV'ye brüt aktarım; sonrası izlenmez</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.32</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2016.pdf" target="_blank" rel="noopener" title="TMS 16 – KGK metni">TMS 16</a></td><td>Net aktarım; KHV'de bırakma</td></tr>
+    <tr><td>V22</td><td>Muaf sözleşmede değişiklik</td><td>Değişiklik girilmez; yeni kiralama olarak girilir</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.7</a> (yalnızca kısa vadeli)</td><td>Düşük değerli kiralamada değişikliğin aynı sözleşmede izlenmesi</td></tr>
+    <tr><td>V23</td><td>Kur kaynağı</td><td>TCMB döviz alış kuru; o gün kur yoksa önceki en yakın günün kuru</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2021.pdf" target="_blank" rel="noopener" title="TMS 21 – KGK metni">TMS 21.21–22</a></td><td>Standart kur türünü belirlemez; satış veya efektif kur farklı tutar verir</td></tr>
+  </tbody>
+</table></div>
+</section>
+</section>
+
+<section id="kontroller">
+  <h3>Kontroller</h3>
+
+  <p>Kontrolcü hesaplamadan önce çalışır ve sonuçları yükleme ekranında listeler. Her bulgu sayfa, satır ve sütun adresiyle verilir.</p>
+  <div class="table-wrap"><table>
+  <thead><tr><th>Seviye</th><th>Anlamı</th></tr></thead>
+  <tbody>
+    <tr><td><span class="chip red">Hata</span></td><td>Hesaplama yapılmaz, çıktı üretilmez. Kullanıcı düzeltip dosyayı yeniden yükler.</td></tr>
+    <tr><td><span class="chip amber">Uyarı</span></td><td>Hesaplama yapılır; durum Uyarılar sayfasına yazılır, kullanıcının doğrulaması beklenir.</td></tr>
+    <tr><td><span class="chip blue">Bilgi</span></td><td>Uygulanan bir kuralın sonucu bildirilir (ör. kısa vadeli muafiyet uygulandı).</td></tr>
+  </tbody>
+</table></div>
+<section id="kontrol-genel">
+  <h4>Genel kontroller</h4>
+
+  <p>Dosyanın yapısını ve hücre değerlerini denetler. Bu katman bütün araçlarda ortaktır.</p>
+  <div class="table-wrap"><table class="compact">
+  <thead><tr><th>Kod</th><th>Seviye</th><th>Kontrol</th></tr></thead>
+  <tbody>
+    <tr><td><code>dosya</code></td><td><span class="chip red">Hata</span></td><td>Dosya okunabiliyor mu?</td></tr>
+    <tr><td><code>sayfalar</code></td><td><span class="chip red">Hata</span></td><td>Şablonun bütün sayfaları var mı?</td></tr>
+    <tr><td><code>sayfa_adlari</code></td><td><span class="chip red">Hata</span></td><td>Sayfa adları doğru okunuyor mu?</td></tr>
+    <tr><td><code>surum</code></td><td><span class="chip red">Hata</span></td><td>Şablon sürümü güncel mi?</td></tr>
+    <tr><td><code>yapisal_kodlar</code></td><td><span class="chip red">Hata</span></td><td>Yapısal kodlar (5. satır) tam ve değiştirilmemiş mi?</td></tr>
+    <tr><td><code>tek_satir</code></td><td><span class="chip red">Hata</span></td><td>Tek satırlık sayfalarda yalnızca 6. satır mı dolu?</td></tr>
+    <tr><td><code>tur</code></td><td><span class="chip red">Hata</span></td><td>Hücre değerleri doğru türde mi? (tarih, sayı, metin)</td></tr>
+    <tr><td><code>liste</code></td><td><span class="chip red">Hata</span></td><td>Liste alanlarında yalnızca listedeki değerler mi var?</td></tr>
+    <tr><td><code>sinir</code></td><td><span class="chip red">Hata</span></td><td>Sayı ve tarihler izin verilen aralıkta mı?</td></tr>
+    <tr><td><code>zorunlu</code></td><td><span class="chip red">Hata</span></td><td>Zorunlu alanlar dolu mu?</td></tr>
+    <tr><td><code>sartli</code></td><td><span class="chip red">Hata</span></td><td>Şartlı zorunlu alanlar şartı sağlandığında dolu mu?</td></tr>
+  </tbody>
+</table></div>
+</section>
+<section id="kontrol-tfrs">
+  <h4>TFRS 16 kontrolleri</h4>
+
+  <p>Alanlar arası kuralları ve standarda uygunluğu denetler: süre ve opsiyonların tutarlılığı, değişiklik matrisi, ödeme planında boşluk veya çakışma, kurların varlığı gibi.</p>
+  <details class="fold">
+  <summary>TFRS 16 kontrollerinin listesi</summary>
+<div class="table-wrap tall"><table class="compact">
+  <thead><tr><th>Kod</th><th>Sayfa</th><th>Seviye</th><th>Kontrol</th></tr></thead>
+  <tbody>
+    <tr><td><code>donem_suresi</code></td><td>A</td><td><span class="chip red">Hata</span></td><td>Dönem sonu dönem başından sonra ve dönem en fazla 12 ay mı?</td></tr>
+    <tr><td><code>donem_ay_basi_sonu</code></td><td>A</td><td><span class="chip amber">Uyarı</span></td><td>Dönem ay başında başlayıp ay sonunda bitiyor mu?</td></tr>
+    <tr><td><code>sozlesme_no_benzersiz</code></td><td>B</td><td><span class="chip red">Hata</span></td><td>Sözleşme numaraları benzersiz mi?</td></tr>
+    <tr><td><code>dusuk_deger_muafiyet_yok</code></td><td>B</td><td><span class="chip red">Hata</span></td><td>Düşük değer muafiyeti uygulanmıyorsa sözleşme düşük değerli işaretlenmemiş mi?</td></tr>
+    <tr><td><code>donem_sonrasi_baslangic</code></td><td>B</td><td><span class="chip blue">Bilgi</span></td><td>Dönem sonundan sonra başlayan kiralama var mı?</td></tr>
+    <tr><td><code>suresiz_sozlesme_suresi</code></td><td>B</td><td><span class="chip red">Hata</span></td><td>Süresiz sözleşmede sözleşme süresi boş mu?</td></tr>
+    <tr><td><code>fesih_ayi_sure</code></td><td>B</td><td><span class="chip red">Hata</span></td><td>En erken fesih ayı sözleşme süresinden küçük mü?</td></tr>
+    <tr><td><code>fesih_hakki_yok</code></td><td>B</td><td><span class="chip amber">Uyarı</span></td><td>Fesih hakkı yokken fesih ayı veya kullanım süresi girilmiş mi?</td></tr>
+    <tr><td><code>kullanim_araligi</code></td><td>B</td><td><span class="chip red">Hata</span></td><td>Kullanım süresi fesih ayı ile sözleşme süresi arasında mı?</td></tr>
+    <tr><td><code>suresiz_uzatma</code></td><td>B</td><td><span class="chip red">Hata</span></td><td>Süresiz sözleşmede uzatma opsiyonu boş mu?</td></tr>
+    <tr><td><code>uzatma_opsiyonu_asimi</code></td><td>B</td><td><span class="chip red">Hata</span></td><td>Kesin uzatma, uzatma opsiyonunu aşmıyor mu?</td></tr>
+    <tr><td><code>fesih_ve_uzatma</code></td><td>B</td><td><span class="chip red">Hata</span></td><td>Erken fesih ve uzatma birlikte kesin girilmemiş mi?</td></tr>
+    <tr><td><code>kiralama_suresi_min</code></td><td>B</td><td><span class="chip red">Hata</span></td><td>Hesaplanan kiralama süresi en az 1 ay mı?</td></tr>
+    <tr><td><code>iskonto_zorunlu</code></td><td>B</td><td><span class="chip red">Hata</span></td><td>Muaf olmayan sözleşmede iskonto oranı türü ve oranı girilmiş mi?</td></tr>
+    <tr><td><code>iskonto_yuksek</code></td><td>B</td><td><span class="chip amber">Uyarı</span></td><td>İskonto oranı %50&#x27;yi aşıyor mu?</td></tr>
+    <tr><td><code>kisa_vadeli_bilgi</code></td><td>B</td><td><span class="chip blue">Bilgi</span></td><td>Kısa vadeli muafiyet uygulanan sözleşmeler</td></tr>
+    <tr><td><code>satinalma_kisa_vade</code></td><td>B</td><td><span class="chip blue">Bilgi</span></td><td>Satın alma opsiyonu nedeniyle kısa vadeli sayılmayan sözleşmeler</td></tr>
+    <tr><td><code>restorasyon_tarihi_once</code></td><td>B</td><td><span class="chip red">Hata</span></td><td>Restorasyon tarihi kiralama başlangıcından sonra mı?</td></tr>
+    <tr><td><code>restorasyon_tarihi_uzak</code></td><td>B</td><td><span class="chip amber">Uyarı</span></td><td>Restorasyon tarihi kiralama bitişine yakın mı (±3 ay)?</td></tr>
+    <tr><td><code>satinalma_tarihi</code></td><td>B</td><td><span class="chip red">Hata</span></td><td>Satın alma opsiyonu tarihi kiralama süresi içinde mi?</td></tr>
+    <tr><td><code>satinalma_uzatma</code></td><td>B</td><td><span class="chip amber">Uyarı</span></td><td>Satın alma opsiyonu ile kesin uzatma birlikte girilmiş mi?</td></tr>
+    <tr><td><code>kdg_mulkiyet</code></td><td>B</td><td><span class="chip amber">Uyarı</span></td><td>KDG, mülkiyet devri veya satın alma ile birlikte girilmiş mi?</td></tr>
+    <tr><td><code>fesih_cezasi</code></td><td>B</td><td><span class="chip red">Hata</span></td><td>Fesih cezası yalnızca erken fesih kesinse mi girilmiş?</td></tr>
+    <tr><td><code>faydali_omur_kisa</code></td><td>B</td><td><span class="chip blue">Bilgi</span></td><td>Faydalı ömrü kiralama süresinden kısa olan sözleşmeler</td></tr>
+    <tr><td><code>faydali_omur_zorunlu</code></td><td>B</td><td><span class="chip red">Hata</span></td><td>Mülkiyet devri veya satın alma opsiyonu varsa faydalı ömür girilmiş mi? (arsa hariç)</td></tr>
+    <tr><td><code>satinalma_opsiyon_tutarli</code></td><td>B</td><td><span class="chip red">Hata</span></td><td>Satın alma bedeli girilen sözleşmede satın alma opsiyonu Evet mi?</td></tr>
+    <tr><td><code>dusuk_deger_bilgi</code></td><td>B</td><td><span class="chip blue">Bilgi</span></td><td>Düşük değerli muafiyet uygulanan sözleşmeler</td></tr>
+    <tr><td><code>mdv_transfer_bilgi</code></td><td>B</td><td><span class="chip blue">Bilgi</span></td><td>Dönem içinde mülkiyeti devralınarak maddi duran varlıklara aktarılan sözleşmeler</td></tr>
+    <tr><td><code>degisiklik_sozlesme_var</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Değişikliklerdeki sözleşmeler Kiralamalar sayfasında var mı?</td></tr>
+    <tr><td><code>muaf_degisiklik</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Muaf sözleşmeye değişiklik girilmemiş mi?</td></tr>
+    <tr><td><code>detay_tur</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Değişiklik detayı değişiklik türüne ait mi?</td></tr>
+    <tr><td><code>olcum_baslangic</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Ölçüm tarihi kiralama başlangıcından sonra mı?</td></tr>
+    <tr><td><code>ayni_gun_degisiklik</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Aynı sözleşmede aynı tarihli birden fazla değişiklik var mı?</td></tr>
+    <tr><td><code>degisiklik_matrisi</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Değişiklik detayına göre zorunlu alanlar dolu, girilmemesi gerekenler boş mu? (Değişiklik Matrisi)</td></tr>
+    <tr><td><code>sartli_guncel</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Şartlı değişiklik alanları güncel sözleşme koşullarına göre dolu mu?</td></tr>
+    <tr><td><code>sure_yd_karar</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Süre yeniden değerlendirmesinde yeni kullanım süresi veya uzatma kararı girilmiş mi?</td></tr>
+    <tr><td><code>yeni_fesih_tutarli</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Yeni fesih ayı ve kullanım süresi yeni sözleşme süresiyle tutarlı mı?</td></tr>
+    <tr><td><code>yeni_uzatma</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Yeni uzatma kararı opsiyonu aşmıyor ve erken fesihle çelişmiyor mu?</td></tr>
+    <tr><td><code>satinalma_degerlendirme</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Satın alma opsiyonu değerlendirmesinin bilgileri tam ve tutarlı mı?</td></tr>
+    <tr><td><code>sure_yonu</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Süre uzatmada yeni süre daha uzun, kısaltmada daha kısa mı?</td></tr>
+    <tr><td><code>yeni_bitis_olcum</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Değişiklik sonrası kiralama bitişi ölçüm tarihinden sonra mı?</td></tr>
+    <tr><td><code>fesih_sonrasi</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Tamamen feshedilen sözleşmeye sonradan değişiklik girilmemiş mi?</td></tr>
+    <tr><td><code>yeni_plan_versiyon</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Yeni ödeme planı gerektiren değişikliklerin D sayfasında versiyonu var mı?</td></tr>
+    <tr><td><code>kisalan_sure_plan</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Süre kısaldığında eski ödeme planı yeni bitişten sonraya uzanıyorsa yeni ödeme planı girilmiş mi?</td></tr>
+    <tr><td><code>donem_sonrasi_degisiklik</code></td><td>C</td><td><span class="chip blue">Bilgi</span></td><td>Dönem sonundan sonraki değişiklikler (bu dönemin hesabına alınmaz)</td></tr>
+    <tr><td><code>fesih_bedeli_kesin</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Fesih bedeli yalnızca yeni kararlara göre erken fesih kesinse mi girilmiş?</td></tr>
+    <tr><td><code>birlesik_sure_kisalma</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Kiralama süresini kısaltan sözleşme değişikliği yalnızca Süre Kısaltma olarak mı girilmiş?</td></tr>
+    <tr><td><code>devir_sonrasi_degisiklik</code></td><td>C</td><td><span class="chip red">Hata</span></td><td>Varlığın mülkiyeti devralındıktan sonra değişiklik girilmemiş mi?</td></tr>
+    <tr><td><code>odeme_sozlesme_var</code></td><td>D</td><td><span class="chip red">Hata</span></td><td>Ödemelerdeki sözleşmeler Kiralamalar sayfasında var mı?</td></tr>
+    <tr><td><code>versiyon_karsilik</code></td><td>D</td><td><span class="chip red">Hata</span></td><td>Her ödeme versiyonunun C sayfasında karşılığı olan bir değişiklik var mı?</td></tr>
+    <tr><td><code>versiyon0</code></td><td>D</td><td><span class="chip red">Hata</span></td><td>Bilançoya alınan her sözleşmenin ilk ödeme planı (versiyon 0) var mı?</td></tr>
+    <tr><td><code>odeme_baslangic</code></td><td>D</td><td><span class="chip red">Hata</span></td><td>İlk ödeme tarihleri kiralama başlangıcından sonra mı?</td></tr>
+    <tr><td><code>tek_seferlik</code></td><td>D</td><td><span class="chip red">Hata</span></td><td>Tek seferlik ödemelerde ödeme adedi 1 mi?</td></tr>
+    <tr><td><code>versiyon_olcum</code></td><td>D</td><td><span class="chip red">Hata</span></td><td>Değişiklik sonrası planlar ölçüm tarihinden önceye tarihli ödeme içermiyor mu?</td></tr>
+    <tr><td><code>plan_bosluk</code></td><td>D</td><td><span class="chip amber">Uyarı</span></td><td>Ödeme planında boşluk var mı?</td></tr>
+    <tr><td><code>plan_cakisma</code></td><td>D</td><td><span class="chip red">Hata</span></td><td>Ödeme planında aynı sıklıkta, aynı dönemi kapsayan iki satır var mı?</td></tr>
+    <tr><td><code>plan_kapsam</code></td><td>D</td><td><span class="chip amber">Uyarı</span></td><td>Ödeme planı kiralama süresinin sonuna kadar gidiyor mu?</td></tr>
+    <tr><td><code>bitis_sonrasi_odeme</code></td><td>D</td><td><span class="chip amber">Uyarı</span></td><td>Kiralama bitişinden sonraki ilk günden sonra tarihli ödeme var mı?</td></tr>
+    <tr><td><code>sifir_tutar</code></td><td>D</td><td><span class="chip blue">Bilgi</span></td><td>0 tutarlı ödeme satırı olan sözleşmeler (kirasız dönem)</td></tr>
+    <tr><td><code>ilk_kira_cift</code></td><td>D</td><td><span class="chip amber">Uyarı</span></td><td>İlk dönem kirası iki yerde girilmiş olabilir mi?</td></tr>
+    <tr><td><code>plan_versiyon_bosluk</code></td><td>D</td><td><span class="chip red">Hata</span></td><td>Değişiklik sonrası ödeme planı, değişiklikten sonraki ilk ödemeden başlıyor mu?</td></tr>
+    <tr><td><code>satinalma_sonrasi_odeme</code></td><td>D</td><td><span class="chip red">Hata</span></td><td>Kullanılacak satın alma opsiyonunun tarihinden sonra kira ödemesi var mı?</td></tr>
+    <tr><td><code>plan_cakisma_siklik</code></td><td>D</td><td><span class="chip amber">Uyarı</span></td><td>Ödeme planında farklı sıklıkta, aynı dönemi kapsayan iki satır var mı?</td></tr>
+    <tr><td><code>kur_tarih_benzersiz</code></td><td>E</td><td><span class="chip red">Hata</span></td><td>Kur tarihleri benzersiz mi?</td></tr>
+    <tr><td><code>kur_var</code></td><td>E</td><td><span class="chip red">Hata</span></td><td>Dövizli sözleşmeler için başlangıç tarihinde veya öncesinde kur var mı?</td></tr>
+    <tr><td><code>kur_guncel</code></td><td>E</td><td><span class="chip amber">Uyarı</span></td><td>Kullanılan kurlar güncel mi? (her ay sonu için en yakın kur 5 günden eski olmamalı)</td></tr>
+    <tr><td><code>kur_bir</code></td><td>E</td><td><span class="chip red">Hata</span></td><td>Gereken para birimlerinde tam 1 girilmiş kur var mı?</td></tr>
+    <tr><td><code>kur_kritik_gun</code></td><td>E</td><td><span class="chip red">Hata</span></td><td>Başlangıç ve değişiklik günleri için güncel kur var mı? (en yakın kur 5 günden eski olmamalı)</td></tr>
+    <tr><td><code>kur_odeme_guncel</code></td><td>E</td><td><span class="chip amber">Uyarı</span></td><td>Dönem içindeki ödeme günleri için güncel kur var mı? (en yakın kur 5 günden eski olmamalı)</td></tr>
+  </tbody>
+</table></div>
+</details>
+</section>
+<section id="kontrol-ic">
+  <h4>Hesaplayıcı ve yazıcı güvenceleri</h4>
+
+  <p><strong>Hesaplayıcı</strong>, kontrolcünün yakalaması gereken bir tutarsızlıkla karşılaşırsa sessizce devam etmez; sözleşme numarası ve ilgili kuralla durur. Örnekler: iskonto oranı boş, kiralama süresi 1 aydan kısa, versiyon 0 planı yok, kiralama sonunda yükümlülük sıfırlanmıyor, mülkiyet devrinden sonra değişiklik var.</p>
+  <p><strong>Yazıcı</strong>, Excel'e yazdığı her ölçüm satırını hesaplayıcının değerleriyle karşılaştırır ve çıktıdaki özet kontrollerin değerini kendisi hesaplar. Tutmayan her kontrol <span class="sheet">10. Uyarılar</span> sayfasına Hata olarak yazılır ve kapak sayfasında görünür.</p>
+</section>
+</section>
+
+<section id="cikti">
+  <h3>Çıktı Dosyası</h3>
+
+  <p>Çıktı bir Excel dosyasıdır. Girdiden gelen değerler mavi, formüller siyah yazılır. Kırmızı, kalın ve altı çizili hücreler bağlantıdır ve ilgili satıra götürür. Çıktıdaki hiçbir tutar sabit yazılmaz: araç ortadan kalksa da Excel hücre hücre izlenebilir.</p>
+<section id="cikti-sayfalar">
+  <h4>Sayfalar</h4>
+<div class="table-wrap"><table>
+  <thead><tr><th>Sayfa</th><th>İçerik</th></tr></thead>
+  <tbody>
+    <tr><td><span class="sheet">0. Raporla.org</span></td><td>Kapak: rapor bilgileri, motor ve şablon sürümü, kontrol durumu, içindekiler</td></tr>
+    <tr><td><span class="sheet">1. İşletme Özet Raporu</span></td><td>Bilanço ve gelir tablosu tutarları (muaf kira gideri kısa vadeli ve düşük değerli olarak ayrı), vade analizi, varlık sınıfına göre KHV (MDV'ye transfer dahil) ve yükümlülük hareket tabloları, ertelenmiş vergi, özet kontroller ve defter mutabakatı</td></tr>
+    <tr><td><span class="sheet">2. Sözleşme Özet Raporu</span></td><td>Listeden seçilen sözleşmenin bilgileri, dönem tutarları, kontrolleri ve başlangıçtan sona hareket tablosu</td></tr>
+    <tr><td><span class="sheet">3. TFRS Defter</span></td><td>Bilançoya alınan kiralamaların dönem içi muhasebe kayıtları (muaf sözleşmeler hariç); toplam borç = toplam alacak kontrolü</td></tr>
+    <tr><td><span class="sheet">4. Hareketler</span></td><td>Her sözleşmenin başlangıçtan sona bütün satırları (ay sonu, ödeme, olay); yükümlülük, KHV, birikmiş amortisman ve restorasyon karşılığı sütunları</td></tr>
+    <tr><td><span class="sheet">5. Hesaplamalar</span></td><td>Her ölçüm (başlangıç ve her değişiklik) için tek satır: kararlar, öncesi bakiyeler, adım 1, adım 2, sonrası, restorasyonun ilk ölçümü</td></tr>
+    <tr><td><span class="sheet">6. Ödeme Planı</span></td><td>Her ölçümde iskonto edilen ödemeler, iskonto faktörleri ve bugünkü değerler</td></tr>
+    <tr><td><span class="sheet">7. Kurlar</span></td><td>Kullanılan kurlar (1 birim), kurun alındığı tarih, TCMB kuru ve birimi</td></tr>
+    <tr><td><span class="sheet">8. Parametreler</span></td><td>Dönem, fonksiyonel para birimi, vergi oranı</td></tr>
+    <tr><td><span class="sheet">9. Muaf Sözleşmeler</span></td><td>Muafiyet türü, toplam ödeme, fesih cezası, alınan teşvik ve dönem gideri</td></tr>
+    <tr><td><span class="sheet">10. Uyarılar</span></td><td>Kontrolcü ve yazıcı bulguları, sürüm bilgisi</td></tr>
+  </tbody>
+</table></div>
+</section>
+<section id="cikti-akis">
+  <h4>Sayfalar arası akış</h4>
+
+  <figure class="schema">
+    <ol class="flow">
+      <li>Parametreler<small>Kurlar · Ödeme Planı</small></li>
+      <li>Hesaplamalar<small>Ölçüm bazında</small></li>
+      <li>Hareketler<small>Tarih bazında</small></li>
+      <li>Raporlar<small>Defter · Özetler</small></li>
+    </ol>
+    <figcaption>Veri yalnızca soldan sağa akar; hiçbir sayfa kendisinden sonrakine başvurmaz.</figcaption>
+  </figure>
+  <ul>
+    <li><strong><span class="sheet">4. Hareketler</span></strong> rutin satırlarda topla-çıkardır: gün tarihlerden, faiz = açılış × ((1 + oran) <sup>gün/365</sup> − 1), amortisman = açılış × gün ÷ kalan gün, yükümlülük kapanışı = açılış + ilk kayıt + faiz − ödeme + yeniden ölçüm − azalış, KHV kapanışı = açılış + ilk kayıt − amortisman + yeniden ölçüm − azalış − MDV'ye transfer. Birikmiş amortisman = açılış + amortisman − kapanan (azalışta KHV ile aynı oranda; fesih, kiralama sonu ve transferde tamamı). Restorasyon karşılığı sözleşme para biriminde faiz işletilerek yürütülür, satır kuruyla çevrilir; fark kur farkıdır. Ödeme <span class="sheet">6. Ödeme Planı</span>'ndan; olay tutarları, oran ve amortisman bitişi <span class="sheet">5. Hesaplamalar</span>'dan; kur <span class="sheet">7. Kurlar</span>'dan gelir.</li>
+    <li><strong><span class="sheet">5. Hesaplamalar</span></strong> her ölçüm için tek satırdır. Değişiklik öncesi yükümlülük, eski planın kalan ödemelerinin eski oranla bugünkü değeridir; değişiklik öncesi KHV, önceki ölçümden sonraki KHV × kalan gün ÷ toplam gündür.</li>
+    <li><strong>Raporlar</strong> Hareketler'den SUMIFS ile toplanır.</li>
+  </ul>
+</section>
+<section id="cikti-kontrol">
+  <h4>Çıktı nasıl kontrol edilir?</h4>
+
+  <ol>
+    <li><strong>Kapak:</strong> <span class="sheet">0. Raporla.org</span> sayfasında kontrol durumu ve sürümler okunur. Kontrollerden biri tutmuyorsa çıktı kullanılmamalıdır.</li>
+    <li><strong>Uyarılar:</strong> <span class="sheet">10. Uyarılar</span> sayfasındaki her uyarı tek tek değerlendirilir; uyarı bir hata değildir ama doğrulama ister.</li>
+    <li><strong>Özet kontroller:</strong> <span class="sheet">1. İşletme Özet Raporu</span> sayfasındaki kontrollerin hepsi "Tamam" göstermelidir. Bu kontroller şunları sınar:
+      <ul>
+        <li>KHV ve kira yükümlülüğü hareket tabloları: dönem başı + hareketler = dönem sonu</li>
+        <li>Bilanço tutarları = hareket tabloları</li>
+        <li>Her sözleşmenin son satırında kira yükümlülüğü sıfır</li>
+        <li>Hareketler'deki ödemeler = Ödeme Planı'nda ödenen satırlar</li>
+        <li>Hareketler'deki olay tutarları ve değişiklik öncesi bakiyeler = Hesaplamalar</li>
+        <li>TFRS Defter: toplam borç = toplam alacak</li>
+        <li>TFRS Defter = gelir tablosu: amortisman, faiz, restorasyon finansman gideri, kur farkı ve değişiklik kâr/zararı hesaplarının dönem hareketi özetteki tutarlara eşit</li>
+        <li>TFRS Defter = bilanço hareketi: KHV (maliyet ve birikmiş amortisman), kira yükümlülüğü ve restorasyon karşılığı hesaplarının dönem hareketi, dönem sonu ile dönem başı farkına eşit</li>
+      </ul>
+      Defter kayıtları iki haneye yuvarlandığından son iki kontrolde kayıt satırı başına 0,005 yuvarlama payı kabul edilir.
+    </li>
+    <li><strong>Sözleşme izleme:</strong> <span class="sheet">2. Sözleşme Özet Raporu</span> sayfasında sözleşme listeden seçilir. Hareket tablosundaki olay satırından <span class="sheet">4. Hareketler</span>'e, oradaki Hesaplama No bağlantısıyla <span class="sheet">5. Hesaplamalar</span>'a, oradan <span class="sheet">6. Ödeme Planı</span>'ndaki ödemelere gidilir. Her ölçümde hangi ödemelerin hangi oranla iskonto edildiği bu yolla görülür.</li>
+    <li><strong>Girdi karşılaştırması:</strong> <span class="sheet">5. Hesaplamalar</span> sayfasındaki karar sütunları (kiralama süresi, bitiş, oran, süre kararı, amortisman esası) sözleşmeyle ve yargı belgeleriyle karşılaştırılır. Hesaplamanın en çok yanılabileceği yer girdidir.</li>
+    <li><strong>Örnekleme:</strong> önemli sözleşmelerden birkaçının yükümlülüğü bağımsız bir hesapla (ör. Excel NBD fonksiyonuna eşdeğer bir iskonto) karşılaştırılır.</li>
+  </ol>
+  <div class="note">
+    <strong>İki bağımsız yol</strong>
+    <p>Değişiklik anındaki bakiye iki farklı yoldan bulunur: <span class="sheet">4. Hareketler</span>'de aylık ileri yürütmeyle, <span class="sheet">5. Hesaplamalar</span>'da kalan ödemelerin bugünkü değeriyle. Hareketler'in son sütunu ikisini her değişiklik satırında karşılaştırır. Fark sıfırsa faiz birikimi, ödeme sırası ve amortisman tutarlıdır.</p>
+  </div>
+</section>
+</section>
+
+<section id="kapsam">
+  <h3>Kapsam ve Sınırlamalar</h3>
+
+  <p>Aracın TFRS 16 kiracı uygulamasının hangi kısmını karşıladığı aşağıdaki üç tabloda verilir. Her tablo önem sırasına göredir; en önemli konu en üsttedir.</p>
+<section id="kapsam-dahil">
+  <h4>Kapsamdakiler</h4>
+
+  <p>Araç bu hükümleri uygular. Bir kısmı yalnızca kısmen karşılanır; eksik kalan kısım ve kullanıcının yapması gereken açıklama sütunundadır.</p>
+  <div class="table-wrap"><table class="compact">
+  <thead><tr><th>Konu</th><th>Hüküm</th><th>Araçta</th></tr></thead>
+  <tbody>
+    <tr><td>Kiralama süresi ve opsiyonlar</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.18–16.21, B34–B41</a></td><td>Kararlardan türetilir; süre ve satın alma yeniden değerlendirmesi desteklenir.</td></tr>
+    <tr><td>Kira yükümlülüğünün ilk ölçümü: sabit ödemeler, KDG, satın alma bedeli, fesih cezası</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.26–16.28</a></td><td>Ödeme planı ve ek kalemler gün bazında iskonto edilir.</td></tr>
+    <tr><td>Kullanım hakkı varlığının ilk ölçümü</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.23–16.25</a></td><td>Başlangıç ödemeleri, doğrudan maliyet, teşvik ve restorasyon dahil.</td></tr>
+    <tr><td>Ayrı kiralama olmayan değişiklikler</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.45–16.46</a></td><td>Araçta: kapsam azalışı ve süre kısaltmada iki adımlı kısmi kayıt dışı bırakma dahil. Alan artarken sürenin kısalması Süre Kısaltma olarak, ek alanın kirası yeni ödeme planına dahil edilerek girilir. Eksik kısım: alan azalırken sürenin kısalması ve süre kısalmasıyla birlikte gelen diğer birleşik değişiklikler (kapsam dışı olanlar tablosunda).</td></tr>
+    <tr><td>Endeks veya orana bağlı değişken ödemeler</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.27(b), 16.28, 16.42(b)</a></td><td>Ölçüm günündeki endeksle girilen plan; güncellemede mevcut oranla yeniden ölçüm.</td></tr>
+    <tr><td>Yeniden ölçümler (süre, satın alma, KDG)</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.39–16.43</a></td><td>İskonto oranı standarttaki ayrıma göre güncellenir veya korunur.</td></tr>
+    <tr><td>Faiz ve amortisman (maliyet modeli, doğrusal)</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.29–16.32, 16.36–16.38</a></td><td>Gün bazında; amortisman süresi mülkiyet devri ve satın alma opsiyonuna göre belirlenir.</td></tr>
+    <tr><td>Sıfır sınırı</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.39</a></td><td>KHV&#x27;yi aşan azalış kâr veya zarara yazılır.</td></tr>
+    <tr><td>Dövizli kiralamalar</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2021.pdf" target="_blank" rel="noopener" title="TMS 21 – KGK metni">TMS 21.23, 21.28</a></td><td>Yükümlülük kapanış kuruyla, KHV tarihi kurla.</td></tr>
+    <tr><td>Restorasyon karşılığı: ilk ölçüm ve iskontonun çözülmesi</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.24(d)</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2037.pdf" target="_blank" rel="noopener" title="TMS 37 – KGK metni">TMS 37</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2021.pdf" target="_blank" rel="noopener" title="TMS 21 – KGK metni">TMS 21.21–22</a></td><td>Ayrı iskonto oranıyla; faizi kira faizinden ayrı, ay ay o ayın kuruyla izlenir.</td></tr>
+    <tr><td>Mülkiyeti devralınan varlığın maddi duran varlıklara aktarılması</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.32</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2016.pdf" target="_blank" rel="noopener" title="TMS 16 – KGK metni">TMS 16</a></td><td>Satın alma opsiyonu tarihinde veya süre sonunda devirde KHV brüt (maliyet ve birikmiş amortisman) olarak aktarılır; sonrasını, devredilen varlığın ertelenmiş vergisi dahil, araç izlemez.</td></tr>
+    <tr><td>Düşük değerli varlık muafiyeti ve muaf kiralama gideri</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.5(b), 16.6, 16.8, B3–B8</a></td><td>Sözleşme bazında tercih; doğrusal gider.</td></tr>
+    <tr><td>Kısa vadeli kiralama muafiyeti</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.5(a), 16.8</a></td><td>Araçta: tek tercih bütün varlık sınıflarına uygulanır. Eksik kısım: sınıf bazında farklı tercih varsa sözleşmeler ayrı dosyalarda hesaplanır.</td></tr>
+    <tr><td>Bilanço ve gelir tablosu sunumu</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.47, 16.49</a></td><td>KHV ve yükümlülük ayrı; faiz gideri amortismandan ayrı.</td></tr>
+    <tr><td>Kısa ve uzun vade ayrımı</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%201.pdf" target="_blank" rel="noopener" title="TMS 1 – KGK metni">TMS 1.69</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Kirmizi_Kitap/TFRS/TFRS%2018%20.pdf" target="_blank" rel="noopener" title="TFRS 18 – KGK metni">TFRS 18.101</a></td><td>Dönem sonundan sonraki 12 ay içinde vadesi gelen ödemelerin dönem sonuna iskonto edilmiş değeri kısa vadelidir.</td></tr>
+    <tr><td>Dipnot: amortisman, faiz, KHV ilaveleri ve defter değeri (sınıf bazında)</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.53(a), (b), (h), (j)</a></td><td>KHV ve yükümlülük hareket tablolarında.</td></tr>
+    <tr><td>Dipnot: vade analizi</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.58</a></td><td>İskontosuz, üç dilim.</td></tr>
+    <tr><td>Ertelenmiş vergi</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2012.pdf" target="_blank" rel="noopener" title="TMS 12 – KGK metni">TMS 12.22A</a></td><td>Araçta: net tutar; vergi değeri sıfır varsayımıyla. Eksik kısım: brüt varlık ve yükümlülüğün dipnotta gösterimi ve vergi değerinin doğrulanması.</td></tr>
+    <tr><td>Dipnot: kısa vadeli ve düşük değerli kira gideri</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.53(c)–(d)</a></td><td>İşletme özetinde iki tür ayrı satırda, toplamları muaf kira gideri; sözleşme bazında muafiyet türü ve gider (fesih cezası dahil, alınan teşvik düşülmüş).</td></tr>
+    <tr><td>Dipnot: kiralamalara ilişkin toplam nakit çıkışı</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.53(g)</a></td><td>Araçta: bilançodaki kiralamaların ödemeleri. Eksik kısım: muaf kiralama ödemeleriyle birleşik toplam.</td></tr>
+    <tr><td>Nakit akış tablosu sınıflandırması</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.50</a></td><td>Araçta: dönemde tahakkuk eden faiz gideri ve toplam kira ödemesi. Eksik kısım: ödemenin anapara ve faiz olarak ayrılması; tahakkuk eden faiz gideri ödenen faize eşit olmayabilir.</td></tr>
+    <tr><td>Geçiş</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">C5, C8, C10</a></td><td>Araçta: KHV&#x27;nin yükümlülüğe eşit alındığı yöntem, C8(b)(ii). Eksik kısım: tam geriye dönük yöntem ve C8(b)(i).</td></tr>
+    <tr><td>Önceki dönemlerde başka yöntemle tutulmuş kayıtlar</td><td>—</td><td>Araçta: her sözleşme başlangıcından yeniden hesaplanır. Eksik kısım: açılış farkının mutabakatı.</td></tr>
+    <tr><td>Karşılaştırmalı dönem</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%201.pdf" target="_blank" rel="noopener" title="TMS 1 – KGK metni">TMS 1.38</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Kirmizi_Kitap/TFRS/TFRS%2018%20.pdf" target="_blank" rel="noopener" title="TFRS 18 – KGK metni">TFRS 18.31–32</a></td><td>Araçta: tek dönem. Eksik kısım: önceki dönem için araç ayrıca çalıştırılır.</td></tr>
+    <tr><td>Aynı gün birden fazla değişiklik</td><td>—</td><td>Araçta: aynı gün tek değişiklik girilebilir. Eksik kısım: aynı günkü değişiklikler tek satırda birleştirilir.</td></tr>
+    <tr><td>Tek dönem, tek fonksiyonel para birimi, tek vergi oranı</td><td>—</td><td>Farklı durumlar için ayrı dosyalarla çalışılır.</td></tr>
+    <tr><td>Satır sınırı</td><td>—</td><td>Hareketler Excel satır sınırını aşarsa hesaplama durur; dosya bölünür.</td></tr>
+  </tbody>
+</table></div>
+</section>
+<section id="kapsam-disi">
+  <h4>Kapsam dışı olanlar</h4>
+
+  <p>Araç bu konuları ele almaz. Varsa kullanıcı araç dışında tamamlar.</p>
+  <div class="table-wrap"><table class="compact">
+  <thead><tr><th>Konu</th><th>Hüküm</th><th>Kullanıcı ne yapmalı?</th></tr></thead>
+  <tbody>
+    <tr><td>Süre kısalmasıyla birlikte gelen birleşik sözleşme değişiklikleri (ör. alan azalırken sürenin de kısalması; Süre Kısaltma dışındaki bir detayla kiralama süresinin kısalması)</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.46(a)</a></td><td>Araç bu değişiklikleri Hata ile durdurur (birlesik_sure_kisalma); sözleşmeyi ayrıca hesaplar. Destek sonraki sürüme eklenecektir.</td></tr>
+    <tr><td>Yükümlülüğe girmeyen değişken kiralar (ciroya dayalı kira vb.)</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.38(b), 16.53(e)</a></td><td>Gideri ayrıca kaydeder ve dipnotta açıklar.</td></tr>
+    <tr><td>KHV değer düşüklüğü</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.33</a> <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2036.pdf" target="_blank" rel="noopener" title="TMS 36 – KGK metni">TMS 36</a></td><td>Değer düşüklüğü testini ayrıca yapar; sonrasındaki amortismanı düzeltir.</td></tr>
+    <tr><td>Restorasyon tahmin değişiklikleri</td><td><span class="ref">TFRYK 1</span></td><td>Değişikliği KHV&#x27;ye ve karşılığa ayrıca yansıtır.</td></tr>
+    <tr><td>Restorasyon karşılığının kullanılması ve kapatılması</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2037.pdf" target="_blank" rel="noopener" title="TMS 37 – KGK metni">TMS 37.61</a></td><td>Restorasyon yapılıp ödendiğinde karşılığı ayrıca kapatır; gerçekleşen tutar ile karşılık arasındaki farkı kâr veya zarara yazar. Araç karşılığı restorasyon tarihinden sonra da bilançoda gösterir.</td></tr>
+    <tr><td>Alt kiralama</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">B58</a></td><td>Ayrıca ele alır.</td></tr>
+    <tr><td>Satış ve geri kiralama</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.98–16.103</a></td><td>Ayrıca ele alır.</td></tr>
+    <tr><td>Değişken faiz oranına bağlı ödemeler</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.43</a></td><td>Ayrıca hesaplar.</td></tr>
+    <tr><td>İleride alınacak teşvikler için ayrı alan</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.27(a)</a></td><td>Teşviki ilgili ödemeden düşerek D sayfasına net tutarla girer; ödeme tutarı negatif olamaz.</td></tr>
+    <tr><td>Yeniden değerleme modeli; yatırım amaçlı gayrimenkul olan KHV</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.34–16.35</a></td><td>Bu sözleşmeleri ayrıca ölçer.</td></tr>
+    <tr><td>Portföy yaklaşımı</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">B1</a></td><td>Gerekirse sözleşmeleri birleştirip tek satır girer.</td></tr>
+    <tr><td>Sözleşme veya fonksiyonel para biriminin değişmesi</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2021.pdf" target="_blank" rel="noopener" title="TMS 21 – KGK metni">TMS 21.35</a></td><td>Ayrıca ele alır.</td></tr>
+    <tr><td>Alt kiralama geliri; satış ve geri kiralama kazançları (dipnot)</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.53(f), (i)</a></td><td>Ayrıca açıklar.</td></tr>
+    <tr><td>COVID-19 kira imtiyazları</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.46A–16.46B</a></td><td>Kolaylaştırıcı uygulama süresi sona ermiştir.</td></tr>
+    <tr><td>Kiraya veren muhasebesi</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.61–16.97</a></td><td>Araç yalnızca kiracı tarafını hesaplar.</td></tr>
+  </tbody>
+</table></div>
+</section>
+<section id="kapsam-yargi">
+  <h4>Kullanıcı yargısı gerektirenler</h4>
+
+  <p>Bu hükümler kullanıcının değerlendirmesini gerektirir. Araç sonucu girdi olarak alır ve tutarlı uygular; değerlendirmenin doğruluğunu denetleyemez.</p>
+  <div class="table-wrap"><table class="compact">
+  <thead><tr><th>Konu</th><th>Hüküm</th><th>Kullanıcı ne yapmalı?</th></tr></thead>
+  <tbody>
+    <tr><td>İskonto oranının belirlenmesi</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.26</a></td><td>Alternatif borçlanma faiz oranı çalışmasını belgeler.</td></tr>
+    <tr><td>Uygulanabilir süre ve makul kesinlik</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.19, B34–B37</a></td><td>Kullanım ve uzatma kararlarını girer, dayanağını referans sütununda belgeler.</td></tr>
+    <tr><td>Sözleşmenin kiralama içerip içermediği</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.9–16.11, B9–B31</a></td><td>Değerlendirmeyi belgeler; kiralama olduğu kabul edilen sözleşmeyi girer.</td></tr>
+    <tr><td>Değişikliğin ayrı kiralama olup olmadığı</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.44</a></td><td>Ayrı kiralamayı yeni sözleşme olarak girer.</td></tr>
+    <tr><td>Kiralama dışı bileşenlerin ayrılması</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.12–16.16</a></td><td>Bileşenleri ayırır veya 16.15 kolaylaştırıcı uygulamasını belgeler.</td></tr>
+    <tr><td>Kapsam dışı kiralamalar (maden, canlı varlık, lisans vb.)</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.3–16.4</a></td><td>Bu sözleşmeleri şablona girmez.</td></tr>
+    <tr><td>Kur kaynağı</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2021.pdf" target="_blank" rel="noopener" title="TMS 21 – KGK metni">TMS 21.21–22</a></td><td>Kurları girer; araç kullanılan kur 5 günden eskiyse uyarır, başlangıç ve değişiklik günlerinde Hata verir.</td></tr>
+    <tr><td>Ek nitel ve nicel açıklamalar</td><td><a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener" title="TFRS 16 – KGK metni">16.59</a></td><td>Hazırlar.</td></tr>
+    <tr><td>Hesap planı eşleştirmesi</td><td>—</td><td>Muhasebe kayıtlarındaki genel hesap adlarını kendi hesap planına eşler.</td></tr>
+  </tbody>
+</table></div>
+</section>
+<section id="kapsam-tms29">
+  <h4>Enflasyon muhasebesi</h4>
+
+  <p>TMS 29 düzeltmesi araca ileride eklenecektir; şu anda bütün tutarlar nominaldir ve şablonda enflasyon muhasebesi tercihi yalnızca Hayır olarak seçilebilir. KGK, TFRS uygulayan işletmelerin 31 Aralık 2023 ve sonrasında sona eren dönemlere ait finansal tablolarını <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2029.pdf" target="_blank" rel="noopener" title="TMS 29 – KGK metni">TMS 29</a>'a göre düzelterek sunması gerektiğini duyurmuş ve bir <a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TDS/TMS_29_Uygulama_Rehberi.pdf" target="_blank" rel="noopener">uygulama rehberi</a> yayımlamıştır. Fonksiyonel para birimi TL olan bir kiracı, aracın çıktısını ayrıca düzeltir: kira yükümlülüğü ve restorasyon karşılığı parasal kalemdir ve düzeltilmez <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2029.pdf" target="_blank" rel="noopener" title="TMS 29 – KGK metni">TMS 29.12</a>; KHV'nin her katmanı (ilk kayıt, yeniden ölçüm, azalış) kendi tarihinden dönem sonuna endekslenir <a class="ref" href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2029.pdf" target="_blank" rel="noopener" title="TMS 29 – KGK metni">TMS 29.15</a> ve amortisman düzeltilmiş maliyetten yeniden hesaplanır. Gereken tarih ve tutarlar <span class="sheet">5. Hesaplamalar</span> ve <span class="sheet">4. Hareketler</span> sayfalarında ayrı sütunlardadır.</p>
+</section>
+</section>
+
+<section id="dogrulama">
+  <h3>Doğrulama</h3>
+
+  <p>Doğrulama tek seferlik bir adım olarak değil, geliştirmenin her turunda yapıldı: bulunan her hata önce bir test örneğine, sonra bir kurala veya kontrole dönüştü (<a href="#neden">Nasıl geliştirildi?</a>). Bu süreç üç katmandan oluşur ve her katman farklı bir soruya cevap verir:</p>
+  <ul>
+    <li><strong>Geliştirme testleri:</strong> standarttaki uygulama örnekleri, muaf ve dövizli sözleşmeler, her değişiklik türü, satın alma ve mülkiyet devri ve rastgele ödeme planları içeren örnek sözleşmeler, aracın kodunu kullanmayan ayrı bir hesapla karşılaştırıldı. Çıktı Excel'i ayrıca bir hesap tablosu programında yeniden hesaplatıldı ve formül sonuçları aracın değerleriyle karşılaştırıldı. Bu katman, kodun yazıldığı kuralı uyguladığını gösterir.</li>
+    <li><strong>Yayımlanmış örneklerle karşılaştırma:</strong> aracın sonuçlarının uygulamadaki çözümlerle örtüşüp örtüşmediğini sınar.</li>
+    <li><strong>Uç durum örnekleri:</strong> aracın sınır ve istisna durumlarında kendi kurallarını tutarlı uygulayıp uygulamadığını sınar.</li>
+  </ul>
+<section id="dogrulama-yayimlanmis">
+  <h4>Yayımlanmış örneklerle karşılaştırma</h4>
+
+  <p>Standart koyucunun uygulama örnekleri, uluslararası denetim firmalarının ve meslek kuruluşlarının yayınları, bir kamu idaresinin rehberi, Türkçe akademik yayınlar ve eğitim sitelerindeki çözümlü kiralama örnekleri şablona girildi ve araçla yeniden hesaplandı. Her örnekte kaynakta basılı çözüm ile aracın sonucu karşılaştırıldı ve fark nedeniyle birlikte kaydedildi.</p>
+  <p>Her karşılaştırılan değerin dayanağı ayrıca sınıflandırıldı. Yalnızca kaynakta aynen basılı tutarlar ve kaynağın bine, milyona veya tam sayıya yuvarlayarak bastığı tutarlar kanıt sayıldı. Kaynağın yazmadığı ama parçalarından türetilen toplamlar, rakam değil kural veren ifadeler (ör. "bu değişiklikte kâr veya zarar doğmaz"), kaynağın kendi rakamlarının birbiriyle tutmadığı değerler ve iki tarafın farklı ama savunulabilir yöntem kullandığı kalemler kanıt dışında tutuldu.</p>
+  <h5>Farklar nasıl okunmalı?</h5>
+  <p>Yayımlanmış örneklerle tam eşitlik beklenmez. Farkın kaynağı biliniyorsa ve yönü tutarlıysa, fark aracın hatası değil yöntem farkıdır:</p>
+  <ul>
+    <li><strong>Gün sayımı:</strong> yayınların çoğu her yılı eşit sayar ve faizi yıllık dönemlerle hesaplar; araç gerçek günlerle hesaplar (<a href="#y-tarih">Tarihler ve gün sayımı</a>). Artık yıllarda bir günlük ek faiz doğar. Aynı sözleşmeyi gerçek tarihlerle çözen yayınlar araçla aynı sonucu verir.</li>
+    <li><strong>Günlük amortisman:</strong> yayınlar KHV'yi yıllık eşit tutarlarla, araç gün bazında amorti eder; değişiklik öncesi KHV'de küçük farklar doğar.</li>
+    <li><strong>Değişiklik kârı veya zararı:</strong> kısmi kayıt dışı bırakmada sonuç birbirine yakın iki büyük tutarın farkıdır. Bu iki tutardaki çok küçük bir oynama, kâr veya zarar üzerinde yüzde olarak büyük görünür. Bu kalem yüzdeyle değil, yükümlülüğe oranla değerlendirilmelidir.</li>
+    <li><strong>Yuvarlanmış katsayılar:</strong> bazı yayınlar iskonto katsayılarını iki veya üç haneye yuvarlar; araç tam hassasiyetle hesaplar.</li>
+    <li><strong>Kaynak hataları:</strong> birkaç yayında toplama, dizgi veya amortisman tabanı hatası görüldü; bu değerler kanıt sayılmadı.</li>
+  </ul>
+  <h5>Bu karşılaştırma neyi gösterir, neyi göstermez?</h5>
+  <p>Aracın yöntem seçimlerinin (<a href="#y-secimler">Yöntem seçimleri</a>) uygulamadaki yaygın çözümlerle aynı sonuca vardığını, farkların bilinen ve açıklanabilir nedenlerden geldiğini gösterir. Araçtan bağımsız hazırlanmış çözümlerle yapıldığı için, aracın kendi kurallarını sınamaktan öteye geçen tek katmandır.</p>
+  <p>Göstermedikleri: yayımlanmış örnekler çoğunlukla tek sözleşmeli, yıllık ödemeli ve az değişiklikli sade örneklerdir; gerçek bir portföyün karmaşıklığını temsil etmez. Takvim kullanmayan örnekler tarihlere yerleştirilerek girildiğinden bu yerleşim de bir yorumdur. Araçta bulunmayan konular (satış ve geri kiralama, tam geriye dönük geçiş, COVID-19 kira imtiyazları, sözleşme bazında ertelenmiş vergi) karşılaştırılmadı. Örnekler aracın geliştiricisi tarafından seçildi ve girildi; adı geçen kuruluş ve yazarlar aracı incelememiş ve onaylamamıştır.</p>
+  <h5>Bir örnek: Örnek 18</h5>
+  <p>Standarttaki Örnek 18'de alan artar ve süre kısalır. Örnek araca Süre Kısaltma olarak, ek alanın kirası yeni ödeme planına dahil edilerek girildi. Farkların tamamı gün sayımından gelir:</p>
+  <div class="table-wrap"><table class="compact">
+  <thead><tr><th>Kalem</th><th class="num">Standart</th><th class="num">Araç</th><th>Fark nedeni</th></tr></thead>
+  <tbody>
+    <tr><td>Değişiklik öncesi KHV</td><td class="num">368.004</td><td class="num">367.952,76</td><td>Gün sayımı</td></tr>
+    <tr><td>Yükümlülük azalışı</td><td class="num">153.935</td><td class="num">153.910,61</td><td>Gün sayımı</td></tr>
+    <tr><td>KHV azalışı</td><td class="num">147.202</td><td class="num">147.100,50</td><td>Gün sayımı</td></tr>
+    <tr><td>Kâr</td><td class="num">6.733</td><td class="num">6.810,11</td><td>Gün sayımı</td></tr>
+    <tr><td>Yeniden ölçülen yükümlülük</td><td class="num">393.647</td><td class="num">393.624,71</td><td>Gün sayımı</td></tr>
+  </tbody>
+</table></div>
+</section>
+<section id="dogrulama-uc">
+  <h4>Uç durum örnekleri</h4>
+
+  <p>Standardın sınır ve istisna durumlarını sınamak için kurgusal sözleşmeler hazırlandı: 29 Şubat ve ay sonu tarihleri, muafiyet eşiklerinin hemen altı ve üstü, çok yüksek ve sıfıra yakın oranlar, kirasız dönemler, süre sonunda tek ödeme, satın alma ve mülkiyet devri, restorasyon, dövizli sözleşmeler, bütün değişiklik ve yeniden ölçüm türleri, dönem sınırına denk gelen olaylar, çok büyük ve çok küçük tutarlar.</p>
+  <p>Beklenen sonuçlar aracın kodunu kullanmayan ayrı bir programla, yalnızca standardın hükümleri ve bu sayfada yazılı yöntem seçimleri esas alınarak hesaplandı ve araç çalıştırılmadan önce sabitlendi. Sonra şablon araca yüklendi; sözleşme bazındaki değerler, işletme toplamları ve aracın üretmesi beklenen uyarı ve bilgi notları karşılaştırıldı.</p>
+  <h5>Farklar nasıl okunmalı?</h5>
+  <p>Bu karşılaştırmada bir fark, ya aracın hatasını ya da beklenen hesabın bu sayfada açıkça yazmayan bir noktada farklı bir varsayım yaptığını gösterir. Görülen farklar ikinci türdendi: bir olayın günün başında mı sonunda mı işlendiği, ay ortasında biten dövizli muaf sözleşmede hangi günün kurunun kullanıldığı, dövizli restorasyon karşılığında iskonto etkisinin finansman gideri ile kur farkı arasında nasıl bölündüğü gibi. Bu farklar bilanço toplamlarını değiştirmez; tutarın iki kalem veya iki dönem arasında nasıl dağıldığını etkiler. Beklenen hesap aracın kuralıyla tekrarlandığında sonuçlar aynı çıktı.</p>
+  <h5>Bu karşılaştırma neyi gösterir, neyi göstermez?</h5>
+  <p>Aracın sınır durumlarında hata vermeden, kendi yazılı kurallarına uygun ve tutarlı hesap yaptığını, beklenen uyarıları ürettiğini ve kontrollerin geçtiğini gösterir. Dokümantasyonun hangi noktalarda yeterince açık olmadığını da ortaya çıkarır.</p>
+  <p>Göstermedikleri: beklenen hesap ile araç aynı yöntem seçimlerine dayandığından, bir seçimin standarda uygunluğu bu karşılaştırmayla sınanmış olmaz; bu, yayımlanmış örneklerle yapılan karşılaştırmanın konusudur. Beklenen sonuçların doğruluğu da kuralların doğru yorumlanmasına bağlıdır. Örnekler kurgusaldır ve aracın geliştiricisinin talebiyle hazırlanmıştır.</p>
+</section>
+<section id="dogrulama-sinir">
+  <h4>Doğrulamanın sınırları</h4>
+
+  <ul>
+    <li>Bütün katmanlar aracın geliştirme süreci içinde yürütüldü; hiçbiri bağımsız bir denetim değildir.</li>
+    <li>Testler kuralların doğru <em>uygulandığını</em> gösterir; doğru <em>seçildiğini</em> ancak yayımlanmış örneklerle karşılaştırma kısmen gösterir. Kural seçimleri <a href="#y-secimler">Yöntem seçimleri</a> tablosundadır.</li>
+    <li>Muhasebe kayıtları, ertelenmiş vergi ve vade analizi iç tutarlılık kontrolleriyle doğrulanmıştır; defter hesaplarının dönem hareketi özet tutarlarıyla karşılaştırılır.</li>
+    <li>Hiçbir test seti, kullanıcının girdiği yargıların ve verinin doğruluğunu sınamaz (<a href="#garanti">Sonuçlar İçin Garanti</a>).</li>
+  </ul>
+</section>
+</section>
+
+<section id="kaynaklar">
+  <h3>Kaynaklar</h3>
+
+  <ul>
+    <li><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%2016.pdf" target="_blank" rel="noopener">TFRS 16 Kiralamalar</a> – KGK, TFRS 2026 Seti</li>
+    <li><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TFRS/TFRS%207.pdf" target="_blank" rel="noopener">TFRS 7 Finansal Araçlar: Açıklamalar</a> – KGK</li>
+    <li><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%201.pdf" target="_blank" rel="noopener">TMS 1 Finansal Tabloların Sunuluşu</a> – KGK; 1 Ocak 2027 öncesinde başlayan raporlama dönemleri</li>
+    <li><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Kirmizi_Kitap/TFRS/TFRS%2018%20.pdf" target="_blank" rel="noopener">TFRS 18 Finansal Tablolarda Sunum ve Açıklama</a> – KGK; 1 Ocak 2027 ve sonrasında başlayan raporlama dönemlerinde TMS 1'in yerini alır</li>
+    <li><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2010.pdf" target="_blank" rel="noopener">TMS 10 Raporlama Döneminden Sonraki Olaylar</a> – KGK</li>
+    <li><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2012.pdf" target="_blank" rel="noopener">TMS 12 Gelir Vergileri</a> – KGK</li>
+    <li><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2016.pdf" target="_blank" rel="noopener">TMS 16 Maddi Duran Varlıklar</a> – KGK</li>
+    <li><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2021.pdf" target="_blank" rel="noopener">TMS 21 Kur Değişiminin Etkileri</a> – KGK</li>
+    <li><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2029.pdf" target="_blank" rel="noopener">TMS 29 Yüksek Enflasyonlu Ekonomilerde Finansal Raporlama</a> – KGK</li>
+    <li><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2036.pdf" target="_blank" rel="noopener">TMS 36 Varlıklarda Değer Düşüklüğü</a> – KGK</li>
+    <li><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TMS_TFRS_Setleri/2026/Mavi_Kitap/TMS/TMS%2037.pdf" target="_blank" rel="noopener">TMS 37 Karşılıklar, Koşullu Borçlar ve Koşullu Varlıklar</a> – KGK</li>
+    <li><a href="https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TDS/TMS_29_Uygulama_Rehberi.pdf" target="_blank" rel="noopener">Yüksek Enflasyonlu Ekonomilerde Finansal Raporlama Hakkında Uygulama Rehberi</a> – KGK</li>
+    <li><a href="https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/2019/ifrs-16-ias-16-lease-term-and-useful-life-of-leasehold-improvements.pdf" target="_blank" rel="noopener">Lease Term and Useful Life of Leasehold Improvements</a> – UFRS Yorum Komitesi gündem kararı, Kasım 2019</li>
+  </ul>
+</section>
+
+    </article>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="container">
+    <span><b class="foot-logo">Raporla<span>.org</span></b> · Ücretsiz ve açık kaynak finansal raporlama araçları</span>
+    <span class="foot-links"><a href="../../yasal/">Kullanım Şartları ve Yasal Uyarı</a><span>© 2026</span></span>
+  </div>
+</footer>
+
+<script src="../../assets/site.js?v=0.1.1"></script>
+<!-- Sıra önemli. Akış: Excel → Okuyucu → Kontrolcü → Hesaplayıcı → Yazıcı -->
+<!-- Ortak: kütüphane, tarih, okuyucu, kontrolcü, Excel yazıcı -->
+<script src="../../assets/lib/xlsx.mini.min.js?v=0.1.1" charset="utf-8"></script>
+<script src="../../assets/tarih.js?v=0.1.1" charset="utf-8"></script>
+<script src="../../assets/okuyucu.js?v=0.1.1" charset="utf-8"></script>
+<script src="../../assets/merkez-kontrol.js?v=0.1.1" charset="utf-8"></script>
+<script src="../../assets/excel-yaz.js?v=0.1.1" charset="utf-8"></script>
+<!-- TFRS 16: şablon tarifi, kontroller, hesaplayıcı, çıktı düzeni, sayfa bağlantısı -->
+<script src="registry.js?v=0.1.1" charset="utf-8"></script>
+<script src="turetme.js?v=0.1.1" charset="utf-8"></script>
+<script src="kontroller.js?v=0.1.1" charset="utf-8"></script>
+<script src="hesaplayici.js?v=0.1.1" charset="utf-8"></script>
+<script src="yazici.js?v=0.1.1" charset="utf-8"></script>
+<script src="sayfa.js?v=0.1.1" charset="utf-8"></script>
+<script src="../../assets/arac.js?v=0.1.1" charset="utf-8"></script>
+<script src="../../assets/toc.js?v=0.1.1"></script>
+</body>
+</html>

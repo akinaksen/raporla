@@ -1,0 +1,89 @@
+/* Şablon satırı (isteğe bağlı) */
+.template{display:flex;align-items:center;gap:14px;margin-top:40px;padding:14px 18px 14px 26px;border-radius:16px;transition:border-color .3s}
+.template:hover{border-color:var(--accent)}
+.template > svg{flex:none;width:26px;height:26px;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.template div{line-height:1.4}
+.template strong{display:block;font-size:.95rem}
+.template span{display:block;color:var(--muted);font-size:.85rem}
+.template .btn{margin-left:auto}
+.template .ornek{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:8px}
+.template .ornek a{display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-size:.82rem;font-weight:500;transition:color .2s}
+.template .ornek a:hover{color:var(--accent-2);text-decoration:underline;text-underline-offset:3px}
+.template .ornek svg{width:15px;height:15px;flex:none;margin-left:-3px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.template:has(.ornek) > svg{align-self:flex-start;margin-top:7px}
+
+/* Üç aşamalı akış: panelin ortak kısmı style.css içinde */
+.flowbar{margin-top:16px}
+.intro + .flowbar{margin-top:40px}
+.stage[data-state="filled"] + .stage::before,.stage[data-state="done"] + .stage::before{border-color:var(--accent)}
+.flowbar .node{justify-content:center;min-height:240px;padding:24px 18px 80px;color:var(--text);font:inherit;cursor:pointer;transition:background-color .3s,border-color .3s,color .3s,box-shadow .3s}
+.flowbar .node:disabled{cursor:default}
+.flowbar .node strong{max-width:100%;overflow-wrap:anywhere}
+.ico svg,.ico i{display:none}
+.ico i{width:24px;height:24px;border:2.5px solid rgba(198,255,0,.2);border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.flowbar :is([data-state="empty"] .i-empty,[data-state="filled"] .i-filled,[data-state="locked"] .i-locked,[data-state="ready"] .i-ready,[data-state="done"] .i-done,[data-state="busy"] .i-busy){display:block}
+
+/* Bekleyen kutunun görünümü ortak .node tanımıdır; aşağıdakiler diğer durumlar */
+.flowbar [data-state="empty"] .node:hover,.flowbar .stage.drag .node{border:1.5px dashed var(--accent);background:rgba(198,255,0,.07)}
+/* Yüklendi, onaylandı veya tamamlandı */
+.flowbar :is([data-state="filled"],[data-state="ready"],[data-state="busy"],[data-state="done"]) .node{border:1.5px solid rgba(198,255,0,.3);background:rgba(198,255,0,.05)}
+:is([data-state="filled"],[data-state="ready"],[data-state="busy"],[data-state="done"]) .ico{border-radius:14px;background:rgba(198,255,0,.13)}
+.flowbar :is([data-state="filled"],[data-state="ready"]) .node:hover{border-color:var(--accent);background:rgba(198,255,0,.09)}
+.flowbar .node:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+
+/* Yasal metin: Hesapla kutusunun içinde */
+.legal{position:absolute;left:16px;right:16px;bottom:16px;color:var(--muted);font-size:.76rem;line-height:1.5;text-align:center;pointer-events:none}
+.legal a{color:var(--accent);font-weight:600;pointer-events:auto}
+.legal a:hover{text-decoration:underline}
+#status{min-height:1.6em;margin-top:12px;color:var(--soft);font-size:.92rem}
+
+/* ---------- Sürüm notları: her sürüm tıklayınca açılır ---------- */
+.changelog{margin-top:24px}
+.kontrol-kutusu + .docs{margin-top:16px}
+.changelog .kicker{line-height:1.6}
+.release + .release{margin-top:6px}
+.release summary{display:inline-flex;align-items:center;gap:10px;padding:4px 0;color:var(--soft);font-size:.95rem;list-style:none;cursor:pointer;transition:color .2s}
+.release summary::-webkit-details-marker{display:none}
+.release summary:hover,.release[open] summary{color:var(--text)}
+.release summary time{color:var(--muted);font-size:.83rem}
+.release svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.release .chevron{width:16px;height:16px;color:var(--muted);transition:transform .25s var(--ease)}
+.release[open] .chevron{transform:rotate(90deg)}
+.release ul{margin:6px 0 10px 8px;padding:2px 0 2px 36px;border-left:1px solid var(--line);color:var(--muted);font-size:.9rem;line-height:1.7}
+.release li::marker{color:var(--accent)}
+
+
+/* Doküman bileşenleri (şema, formül, tablo, not…) dokuman.css içindedir */
+
+@media (max-width:760px){
+  .flowbar .node{min-height:148px;padding:20px 16px}
+  .flowbar #s2 .node{padding-bottom:84px}
+}
+@media (max-width:480px){
+  .template{flex-wrap:wrap;padding:16px}
+  .template .btn{width:100%;justify-content:center;margin-left:0}
+  .template:has(.ornek) > svg{margin-top:0}
+}
+@media (max-width:680px){
+  .flow{flex-direction:column}
+  .flow li + li::before{content:"↓";right:auto;left:50%;top:auto;bottom:calc(100% + 4px);transform:translateX(-50%)}
+}
+
+/* ---------- KONTROL KUTUSU (yükleme kontrollerinin sonucu) ---------- */
+.kontrol-kutusu{margin-top:14px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.02);font-size:.86rem;line-height:1.55}
+.kontrol-kutusu[hidden]{display:none}
+.kk-ozet{padding:12px 16px;border-bottom:1px solid var(--line);color:var(--soft)}
+.kk-ozet strong{color:var(--text)}
+.kk-ozet-hata strong{color:#ff6b6b}
+.kk-ozet-tamam strong{color:var(--accent)}
+.kk-hatalar{margin:0;padding:10px 16px 12px 34px;border-bottom:1px solid var(--line);color:#ffb3b3;max-height:220px;overflow:auto}
+.kk-liste{list-style:none;margin:0;padding:10px 16px;max-height:320px;overflow:auto;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8rem}
+.kk-liste>li{padding:2px 0;color:var(--muted)}
+.kk-liste>li.kk-tamam{color:var(--soft)}
+.kk-liste>li.kk-hata,.kk-liste>li.kk-ic_hata{color:#ff6b6b}
+.kk-liste>li.kk-uyari{color:#ffb347}
+.kk-liste>li.kk-bilgi{color:#7cc4ff}
+.kk-liste>li.kk-atlandi{color:var(--muted);opacity:.6}
+.kk-alt{margin:2px 0 4px;padding-left:22px;font-family:Inter,system-ui,sans-serif;color:var(--soft)}
+.kk-fazla{list-style:none;color:var(--muted)}
